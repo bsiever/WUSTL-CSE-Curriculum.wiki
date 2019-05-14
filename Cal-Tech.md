@@ -3,18 +3,28 @@
 
 ## Differences from ACM Core
 
+## Notes of interest
+- 
 
 
 ## [Core CS courses / description](http://www.cms.caltech.edu/academics/course_desc#cs):
 - CS1: (3-4-1)  Introduction to Computer Programming
-  - Uses Python
+  - Uses Python; Basic CS 1 types of "intro to programming" topics.  Covers OOP. 
 - CS2: (2-6-1) Introduction to Programming Methods
+  - Basic Data Structures and Algorithms
+  - Uses a compiled language
 - CS4: (4-4-2) Fundamentals of Computer Programming
+  - Also Basic Data Structures / Analysis;  Appears to be more theory-oriented
 - CS11: (0-3-0) Computer Language Shop
+  - A "learn a new language" lab type course. 
 - CS21: (3-0-6) Decidability and Tractability.
+  - Theory course (NP, Automata, etc.)
 - CS24: (3-3-3) Introduction to Computing Systems 
+  - Basic Systems (Hardware-software interface, Architecture, O.S., etc)
 - CS38: (3-0-6) Algorithms
+  - Design and analysis of algorithms (also covers NP completeness)
 - CS6a: (3-0-6) Introduction to Discrete Mathematics
+  - Enumeration, Counting, Graphs, sets (not FOL or Prop. Logic/Calculus???; Weird)
 
 ## Misc. observations
 
