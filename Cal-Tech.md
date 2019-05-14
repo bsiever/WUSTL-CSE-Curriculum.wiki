@@ -13,18 +13,24 @@
 - CS2: (2-6-1) Introduction to Programming Methods
   - Basic Data Structures and Algorithms
   - Uses a compiled language
+  - [http://courses.cms.caltech.edu/cs2/19wi/](http://courses.cms.caltech.edu/cs2/19wi/)
 - CS4: (4-4-2) Fundamentals of Computer Programming
   - Also Basic Data Structures / Analysis;  Appears to be more theory-oriented
 - CS11: (0-3-0) Computer Language Shop
   - A "learn a new language" lab type course. 
+  - [http://courses.cms.caltech.edu/cs11/](http://courses.cms.caltech.edu/cs11/)
 - CS21: (3-0-6) Decidability and Tractability.
   - Theory course (NP, Automata, etc.)
+  - [http://users.cms.caltech.edu/~umans/cs21/](http://users.cms.caltech.edu/~umans/cs21/)
 - CS24: (3-3-3) Introduction to Computing Systems 
   - Basic Systems (Hardware-software interface, Architecture, O.S., etc)
+  - [http://courses.cms.caltech.edu/cs24/19sp/](http://courses.cms.caltech.edu/cs24/19sp/)
 - CS38: (3-0-6) Algorithms
   - Design and analysis of algorithms (also covers NP completeness)
+  - [http://users.cms.caltech.edu/~umans/cs38/index.html](http://users.cms.caltech.edu/~umans/cs38/index.html) (Dated version)
 - CS6a: (3-0-6) Introduction to Discrete Mathematics
   - Enumeration, Counting, Graphs, sets (not FOL or Prop. Logic/Calculus???; Weird)
+  - [http://www.math.caltech.edu/~2016-17/1term/ma006a/](http://www.math.caltech.edu/~2016-17/1term/ma006a/)
 
 ## Misc. observations
 
