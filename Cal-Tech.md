@@ -1,8 +1,38 @@
 
-Differences from ACM curriculum.
+# [Undergrade CS Major Site](http://www.cms.caltech.edu/academics/ugrad_cs)
+
+## Differences from ACM Core
 
 
-[Site](http://www.cms.caltech.edu/academics/ugrad_cs)
+
+## [Core CS courses / description](http://www.cms.caltech.edu/academics/course_desc#cs):
+- CS1: (3-4-1)  Introduction to Computer Programming
+  - Uses Python
+- CS2: (2-6-1) Introduction to Programming Methods
+- CS4: (4-4-2) Fundamentals of Computer Programming
+- CS11: (0-3-0) Computer Language Shop
+- CS21: (3-0-6) Decidability and Tractability.
+- CS24: (3-3-3) Introduction to Computing Systems 
+- CS38: (3-0-6) Algorithms
+- CS6a: (3-0-6) Introduction to Discrete Mathematics
+
+## Misc. observations
+
+- Courses units are described in 3 parts: (X-Y-Z) X is class hours, Y is lab hours, and Z is out-of-class work expectations per week.  
+  - They typically add to 9; It looks like 3 is roughly equivalent to 1 course hour in most systems.
+- Terms are ~10 weeks
+
+## Misc. notes on breadth
+- Either a sequence of courses in a Track, or a Undergrad Thesis, or a Mentored Project. 
+  - Tracks:  Databases, Graphics, Learning & Vision, Networking & Distributed Systems, Quantum & Molecular Computing, Robotics
+- 72 additional units (~8 courses over core)
+
+## Misc. other courses 
+- Several math courses (2/102, 3/103, 121).  Not sure on content.
+- Several general science/lab courses
+- General breadth
+- Communication courss 
+
 
 
 Links to Core Courses if available
