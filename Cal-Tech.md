@@ -4,7 +4,7 @@
 ## Differences from ACM Core
 
 ## Notes of interest
-- 
+- The course descriptions cover *everything*.  I'm skeptical that they are all an accurate reflection of actual implementation.
 
 
 ## [Core CS courses / description](http://www.cms.caltech.edu/academics/course_desc#cs):
