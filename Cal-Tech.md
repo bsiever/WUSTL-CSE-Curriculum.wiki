@@ -13,7 +13,8 @@
 - CS2: (2-6-1) Introduction to Programming Methods
   - Basic Data Structures and Algorithms
   - Uses a compiled language
-  - [http://courses.cms.caltech.edu/cs2/19wi/](http://courses.cms.caltech.edu/cs2/19wi/)
+  - [http://courses.cms.caltech.edu/cs2/19wi/](http://courses.cms.caltech.edu/cs2/19wi/) 
+    - Uses Java
 - CS4: (4-4-2) Fundamentals of Computer Programming
   - Also Basic Data Structures / Analysis;  Appears to be more theory-oriented
 - CS11: (0-3-0) Computer Language Shop
