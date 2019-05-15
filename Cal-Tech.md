@@ -1,7 +1,7 @@
 
 # [Undergrade CS Major Site](http://www.cms.caltech.edu/academics/ugrad_cs)
 
-## Differences from ACM Core
+## Comparison to and Differences from ACM Core
 - Many course descriptions appear to go beyond ACM requirements, but coverage isn't clear.
 - 7 significant courses plus a set of language courses (up to 3 language courses).
   - Equivalent to 8  3-hr courses for 10 week terms.  I.e. <240 hours of content contact time. Short of ACM recommendations (279-308). 
