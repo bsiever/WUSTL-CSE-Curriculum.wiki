@@ -7,18 +7,18 @@
 - 7 significant courses plus a set of language courses (up to 3 language courses).
   - Equivalent to 8  3-hr courses for 10 week terms.  I.e. <240 hours of content contact time. Short of ACM recommendations (279-308). 
 - No major departures, but core appears to be more focused on theory/algorithms than ACM curriculum. 
-  - There are several areas that are **not** clearly addressed by course descriptions:
-    - Parallel & Distributed (PD)
-    - Social Issues and Professional Practice (SP)
-    - Intelligent Systems (IS) 
-    - Security / Info Management (IAS, IM)
+- There are several areas that are **not** clearly addressed by course descriptions:
+  - Parallel & Distributed (PD)
+  - Social Issues and Professional Practice (SP)
+  - Intelligent Systems (IS) 
+  - Security / Info Management (IAS, IM)
 
 ## Notes of interest
 - The course descriptions cover *everything*.  I'm skeptical that they are all an accurate reflection of actual implementation.
 - Courses units are described in 3 parts: (X-Y-Z) X is class hours, Y is lab hours, and Z is out-of-class work expectations per week.  
-  - They typically add to 9; It looks like 3 is roughly equivalent to 1 course hour in most systems.
+  - They typically add to 9; It looks like 3 is roughly equivalent to 1 course hour in most systems. 
 - Terms are ~10 weeks
-- "Fundamentals" (CS 1,2,4, 11)+6A address much of ACM Tier-1
+- "Fundamentals Courses" (CS 1,2,4, 11)+6A address much of ACM Tier-1
 - Advice for TAs is great: [https://www.countablethoughts.com/documents/TAAdvice.pdf](https://www.countablethoughts.com/documents/TAAdvice.pdf)
 
 ## Brief summary of [Core CS courses / description](http://www.cms.caltech.edu/academics/course_desc#cs):
