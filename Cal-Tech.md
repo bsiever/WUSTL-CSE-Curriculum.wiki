@@ -17,35 +17,41 @@
 ## Brief summary of [Core CS courses / description](http://www.cms.caltech.edu/academics/course_desc#cs):
 - CS1: (3-4-1)  Introduction to Computer Programming
   - Uses Python; Basic CS 1 types of "intro to programming" topics.  Covers OOP. 
+  - Course link: No public site
+  - Likely ACM Knowledge Area (KA) codes: PL, SDF, SE, CN
   - WUSTL Comparable: CSE131?
 - CS2: (2-6-1) Introduction to Programming Methods
   - Basic Data Structures and Algorithms
   - Uses a compiled language
-  - [http://courses.cms.caltech.edu/cs2/19wi/](http://courses.cms.caltech.edu/cs2/19wi/) 
+  - Course link: [http://courses.cms.caltech.edu/cs2/19wi/](http://courses.cms.caltech.edu/cs2/19wi/) 
     - Uses Java
+  - Likely ACM Knowledge Area (KA) codes: PL, SDF, SE, CN
   - WUSTL Comparable: CSE131, 332?, and 247?
 - CS4: (4-4-2) Fundamentals of Computer Programming
   - Also Basic Data Structures / Analysis;  Appears to be more theory-oriented
+  - Course link: No public site
   - WUSTL Comparable: CSE131 and 247?
 - CS11: (0-3-0) Computer Language Shop
   - A "learn a new language" lab type course. 
-  - [http://courses.cms.caltech.edu/cs11/](http://courses.cms.caltech.edu/cs11/)
+  - Course link: [http://courses.cms.caltech.edu/cs11/](http://courses.cms.caltech.edu/cs11/)
 - CS21: (3-0-6) Decidability and Tractability.
   - Theory course (NP, Automata, etc.)
-  - [http://users.cms.caltech.edu/~umans/cs21/](http://users.cms.caltech.edu/~umans/cs21/)
+  - Course link: [http://users.cms.caltech.edu/~umans/cs21/](http://users.cms.caltech.edu/~umans/cs21/)
   - WUSTL Comparable: Not required? Or maybe 347?
 - CS24: (3-3-3) Introduction to Computing Systems 
   - Basic Systems (Hardware-software interface, Architecture, O.S., etc)
-  - [http://courses.cms.caltech.edu/cs24/19sp/](http://courses.cms.caltech.edu/cs24/19sp/)
+  - Course link: [http://courses.cms.caltech.edu/cs24/19sp/](http://courses.cms.caltech.edu/cs24/19sp/)
   - WUSTL Comparable: CSE132 and CSE361?
 - CS38: (3-0-6) Algorithms
   - Design and analysis of algorithms (also covers NP completeness)
-  - [http://users.cms.caltech.edu/~umans/cs38/index.html](http://users.cms.caltech.edu/~umans/cs38/index.html) (Dated version)
+  - Course link: [http://users.cms.caltech.edu/~umans/cs38/index.html](http://users.cms.caltech.edu/~umans/cs38/index.html) (Dated version)
   - WUSTL Comparable: CSE347?
 - CS6a: (3-0-6) Introduction to Discrete Mathematics
   - Enumeration, Counting, Graphs, sets (not FOL or Prop. Logic/Calculus???; Weird)
-  - [http://www.math.caltech.edu/~2016-17/1term/ma006a/](http://www.math.caltech.edu/~2016-17/1term/ma006a/)
+  - Course link: [http://www.math.caltech.edu/~2016-17/1term/ma006a/](http://www.math.caltech.edu/~2016-17/1term/ma006a/)
   - WUSTL Comparable: CSE240?
+
+
 
 ## (Optional) Notes of program requirements beyond core courses (breadth/depth requirements)
 - Requires either a sequence of courses in a Track, or a Undergrad Thesis, or a Mentored Project. 
