@@ -1,10 +1,17 @@
 
-# [Undergrade CS Major Site](http://www.cms.caltech.edu/academics/ugrad_cs)
+# Link to major requirements
+[Undergrade CS Major Site](http://www.cms.caltech.edu/academics/ugrad_cs)
 
 ## Comparison to and Differences from ACM Core
 - Many course descriptions appear to go beyond ACM requirements, but coverage isn't clear.
 - 7 significant courses plus a set of language courses (up to 3 language courses).
   - Equivalent to 8  3-hr courses for 10 week terms.  I.e. <240 hours of content contact time. Short of ACM recommendations (279-308). 
+- No major departures, but core appears to be more focused on theory/algorithms than ACM curriculum. 
+  - There are several areas that are **not** clearly addressed by course descriptions:
+    - Parallel & Distributed (PD)
+    - Social Issues and Professional Practice (SP)
+    - Intelligent Systems (IS) 
+    - Security / Info Management (IAS, IM)
 
 ## Notes of interest
 - The course descriptions cover *everything*.  I'm skeptical that they are all an accurate reflection of actual implementation.
