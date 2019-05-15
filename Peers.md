@@ -20,5 +20,5 @@
 - [[Purdue]] (Doug)
 - [[Stanford]] (Jon)
 - [[CMU]] (Marion)
-- [[Harvey Mudd]] ((Steve)
+- [[Harvey Mudd]] (Steve)
 - [[Cal Tech]]  (Bill)
