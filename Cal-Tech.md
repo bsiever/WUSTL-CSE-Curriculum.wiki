@@ -2,6 +2,10 @@
 # [Undergrade CS Major Site](http://www.cms.caltech.edu/academics/ugrad_cs)
 
 ## Differences from ACM Core
+- Nothing significant
+  - Many course descriptions appear to go beyond ACM requirements, but coverage isn't clear.
+- 7 significant courses plus a set of language courses (up to 3 language courses).
+  - Equivalent to 8  3-hr courses for 10 week terms.  I.e. <240 hours of content contact time. Short of ACM recommendations (279-308). 
 
 ## Notes of interest
 - The course descriptions cover *everything*.  I'm skeptical that they are all an accurate reflection of actual implementation.
@@ -38,6 +42,8 @@
 - Courses units are described in 3 parts: (X-Y-Z) X is class hours, Y is lab hours, and Z is out-of-class work expectations per week.  
   - They typically add to 9; It looks like 3 is roughly equivalent to 1 course hour in most systems.
 - Terms are ~10 weeks
+- "Fundamentals" (CS 1,2,4, 11)+6A address much of ACM Tier-1
+- Advice for TAs is great: [https://www.countablethoughts.com/documents/TAAdvice.pdf](https://www.countablethoughts.com/documents/TAAdvice.pdf)
 
 ## Misc. notes on breadth
 - Either a sequence of courses in a Track, or a Undergrad Thesis, or a Mentored Project. 
