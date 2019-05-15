@@ -29,11 +29,11 @@
   - WUSTL Comparable: CSE131, 332?, and 247?
 - CS4: (4-4-2) Fundamentals of Computer Programming
   - Also Basic Data Structures / Analysis;  Appears to be more theory-oriented
-  - Course link: No public site
+  - Course link: Some resources at: [https://csman.cms.caltech.edu/?all=1](https://csman.cms.caltech.edu/?all=1)
   - WUSTL Comparable: CSE131 and 247?
 - CS11: (0-3-0) Computer Language Shop
   - A "learn a new language" lab type course. 
-  - Course link: [http://courses.cms.caltech.edu/cs11/](http://courses.cms.caltech.edu/cs11/)
+  - Course link: [http://courses.cms.caltech.edu/cs11/](http://courses.cms.caltech.edu/cs11/); Some resources at: [https://csman.cms.caltech.edu/?all=1](https://csman.cms.caltech.edu/?all=1)
 - CS21: (3-0-6) Decidability and Tractability.
   - Theory course (NP, Automata, etc.)
   - Course link: [http://users.cms.caltech.edu/~umans/cs21/](http://users.cms.caltech.edu/~umans/cs21/)
