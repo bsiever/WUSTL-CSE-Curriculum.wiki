@@ -1,7 +1,7 @@
 # Links to Peers
 
-## Peers for Core-Curriculum Review
 
+## ACM & Notes
 - [ACM 2013](https://www.acm.org/binaries/content/assets/education/cs2013_web_final.pdf): ACM Model (for everyone to review). 
   - "Baseline" for comparisons. 
   - Do a quick skim to get a sense of the contents, especially the Core Tier-1 and Tier-2 Knowledge Areas (KAs). 
@@ -12,6 +12,8 @@
   - In addition to Body of Knowledge expertise, there are also guides about the characteristics that are expected. See [Page 23](https://www.acm.org/binaries/content/assets/education/cs2013_web_final.pdf#page=26) and the [Professional Practice section on page 15](https://www.acm.org/binaries/content/assets/education/cs2013_web_final.pdf#page=18)
   - The "Total Core Hours" is 279-308 hours of content contact time (100% of Tier-1 and 80%-100% of Tier-2).  
     - The current WashU Core classes, cse 131, 132, 240, 247, 332, and 347,  represent about 227 hours (Assuming that 90% of time in a 14-week semester is spent on content).  Some of the omitted hours are almost certainly covered in electives, but it's possible that not all students may be exposed to all of ACM's "core" to the same depth as the ACM curricula recommends.  
+
+## Selected Peers 
 - [[Vanderbilt]]  (Ron)
 - [[UIUC]] (Todd)
 - [[MIT]] (Kunal)
