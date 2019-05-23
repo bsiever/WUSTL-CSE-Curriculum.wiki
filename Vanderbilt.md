@@ -13,7 +13,7 @@ Program breakdown:
 - 9 course courses + 1 unit lab
 - 4 electives
 - 1 unit project seminar
-- 3 unit ethics course (also satisfies distribution)
+- 3 unit CS ethics course (also satisfies distribution)
 
 
 Core
