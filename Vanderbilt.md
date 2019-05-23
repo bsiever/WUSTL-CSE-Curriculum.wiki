@@ -18,19 +18,23 @@ Program breakdown:
 
 Core
 
-- CSE 1101 Programming and problem solving
+- CSE 1101 Programming and problem solving [ CSE 131 ]
 - CSE 2201 Program design and data structures
-- CSE 3251 Intermediate software design
-- CSE 3270 Programming languages
-- EECE 2116 Digital Logic
+- CSE 3251 Intermediate software design [ Design patterns course ]
+- CSE 3270 Programming languages [ CSE 425S ]
+- EECE 2116 Digital Logic [ CSE 260 ]
 - EECE 2166L Presumably the lab for Digital Logic
-- CS 2231 Computer organization
-- CS 3281 OS Principles I
-- CS 2212 Discrete Structures
-- CS 3250 Algorithms
+- CS 2231 Computer organization [ CSE 361S ]
+- CS 3281 OS Principles I [ CSE 431S ]
+- CS 2212 Discrete Structures [ CSE 240 ]
+- CS 3250 Algorithms [ CSE 347 ]
 
 
 ## Notes of interest
+
+From Bill:  This looks like the really old ACM curriculum.
+
+From Ron:  They have 9 required courses and only 4 electives.
 
 
 
