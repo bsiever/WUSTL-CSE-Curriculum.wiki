@@ -9,6 +9,15 @@
 
 ## Brief summary of Core CS courses / description
 
+Program breakdown:
+- 9 course courses
+- 4 electives
+- 1 hour project seminar
+- 3 unit ethics course (also satisfies distribution)
+
+
+Core
+
 - CSE 1101 Programming and problem solving
 - CSE 2201 Program design and data structures
 - CSE 3251 Intermediate software design
