@@ -1,3 +1,5 @@
 Welcome to the WUSTL-CSE-Curriculum wiki!
 
 [[Peers]]: Links to the Peers used for comparison.
+
+[[CSE: Core as of 2019]]
