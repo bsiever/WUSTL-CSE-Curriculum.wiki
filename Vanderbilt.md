@@ -10,9 +10,9 @@
 ## Brief summary of Core CS courses / description
 
 Program breakdown:
-- 9 course courses
+- 9 course courses + 1 unit lab
 - 4 electives
-- 1 hour project seminar
+- 1 unit project seminar
 - 3 unit ethics course (also satisfies distribution)
 
 
