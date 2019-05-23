@@ -9,6 +9,17 @@
 
 ## Brief summary of Core CS courses / description
 
+- CSE 1101
+- CSE 2201
+- CSE 3251
+- CSE 3270
+- EECE 2116
+- EECE 2166L
+- CS 2231
+- CS 3281
+- CS 2212
+- CS 3250
+
 
 ## Notes of interest
 
