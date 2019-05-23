@@ -1,3 +1,4 @@
+# Course Descriptions 
 
 | Course | Title | Description | Units | Pre-reqs | 
 |--------|-------|-------------|-------|----------|
@@ -7,5 +8,7 @@
 | CSE 247 | Data Structures and Algorithms | Study of fundamental algorithms, data structures, and their effective use in a variety of applications. Emphasizes importance of data structure choice and implementation for obtaining the most efficient algorithm for solving a given problem. A key component of this course is worst-case asymptotic analysis, which provides a quick and simple method for determining the scalability and effectiveness of an algorithm. | 3 | CSE 131 | 
 | CSE 332S | Object-Oriented Software Development Laboratory | Intensive focus on practical aspects of designing, implementing and debugging software, using object-oriented, procedural, and generic programming techniques. The course emphasizes familiarity and proficiency with a wide range of C++ language features through hands-on practice completing studio exercises and lab assignments, supplemented with readings and summary presentations for each session.  | 3 | CSE 247 |
 | CSE 347 | Analysis of Algorithms | Introduces techniques for the mathematical analysis of algorithms, including randomized algorithms and non-worst-case analyses such as amortized and competitive analysis. Introduces the standard paradigms of divide-and-conquer, greedy, and dynamic programming algorithms, as well as reductions. Also provides an introduction to the study of intractability and techniques to determine when good algorithms cannot be designed. | 3 | CSE 247|	
+
+# Pre-Req Dependencies in Core 
 
 ![Pre-Req Graph](https://raw.githubusercontent.com/bsiever/WUSTL-CSE-Curriculum/master/ReviewSP19/PrereqGraph/CorePreReqGraph.png?token=AAK3BBR7VKAJRUOHKDB3XS24575JG)
