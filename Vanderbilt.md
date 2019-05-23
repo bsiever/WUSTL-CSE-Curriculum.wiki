@@ -9,16 +9,16 @@
 
 ## Brief summary of Core CS courses / description
 
-- CSE 1101
-- CSE 2201
-- CSE 3251
-- CSE 3270
-- EECE 2116
-- EECE 2166L
-- CS 2231
-- CS 3281
-- CS 2212
-- CS 3250
+- CSE 1101 Programming and problem solving
+- CSE 2201 Program design and data structures
+- CSE 3251 Intermediate software design
+- CSE 3270 Programming languages
+- EECE 2116 Digital Logic
+- EECE 2166L Presumably the lab for Digital Logic
+- CS 2231 Computer organization
+- CS 3281 OS Principles I
+- CS 2212 Discrete Structures
+- CS 3250 Algorithms
 
 
 ## Notes of interest
