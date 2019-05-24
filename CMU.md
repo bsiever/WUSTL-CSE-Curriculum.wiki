@@ -14,14 +14,14 @@ Categories:
 - Free Electives
 
 ## Core Courses
-15-128: Freshman Immigration Course* (3 units)
+**15-128: Freshman Immigration Course*** (3 units)
 - historical perspectives in the field 
 - descriptions of research
 - future trends
 
 *Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take **15-131: Great Practical Ideas in Computer Science** (_Terminal_, _Vim_, _Bash_, _Git_, _LaTeX_; 2 units) concurrently with this course.
 
-15-122: Principles of Imperative Computation**  (10 units)
+**15-122: Principles of Imperative Computation****  (10 units)
 - Reasoning about code: contracts, invariants, interfaces
 - Basic Data Structures and Algorithms: Hash Tables, BST, Linked Lists, Graphs
 - Learn C programming language
@@ -32,7 +32,7 @@ Categories:
 
 **Students with no prior programming experience take **15-112: Fundamentals of Programming** before 15-122.
 
-15-112: Fundamentals of Programming (12 units)
+**15-112: Fundamentals of Programming** (12 units)
 - Problem-Solving with Top-Down Design
 - Testing and Debugging
 - Python Language Constructs
@@ -42,7 +42,7 @@ Categories:
 - Object-Oriented Programming
 - Recursion
 
-15-150: Principles of Functional Programming (12 units)
+**15-150: Principles of Functional Programming** (12 units)
 - Recursion
 - Specifications and Correctness Proofs
 - Work and Span Analysis
@@ -51,54 +51,45 @@ Categories:
 - Higher-order Functions
 - Modular Programming
 
-15-151: Mathematical Foundations for Computer Science (10 units)
+**15-151: Mathematical Foundations for Computer Science** (10 units)
 - Proofs
 - Induction
 - Functions and Sets
 - Combinatorics
 - Probability
 
-15-210: Parallel and Sequential Data Structures and Algorithms (12 units)
+**15-210: Parallel and Sequential Data Structures and Algorithms** (12 units)
 - Algorithm design techniques
-- Parallel algorithms
+- Parallel algorithms, Parallel data structures
 - Analyzing costs by solving recurrences
-- Graph algorithms
-- Parallel data structures
-- Randomized algorithms
+- Randomized algorithms, Graph algorithms
 
-15-213: Introduction to Computer Systems (12 units)
+**15-213: Introduction to Computer Systems** (12 units)
 - Machine-level code and its generation by optimizing compilers
 - Performance evaluation and optimization
 - Computer arithmetic
 - Memory organization and management
-- Networking technology and protocols
-- Supporting concurrent computation
+- Networking technology and protocols, Supporting concurrent computation
 
-15-251: Great Ideas in Theoretical Computer Science (12 units)
+**15-251: Great Ideas in Theoretical Computer Science** (12 units)
 - Algorithms
-- Computability
-- Computational complexity
-- Finite automata
-- Turing machines
-- Graph theory
-- Boolean circuit complexity
+- Computability, Computational complexity
+- Finite automata, Turing machines
+- Graph theory, Boolean circuit complexity
 - P, NP, NP-completeness
 - Probability theory
 - Randomized computation
 - Cryptography
 
-15-451: Algorithm Design and Analysis (12 units)
+**15-451: Algorithm Design and Analysis** (12 units)
 - Efficient data structures
 - Lower bounds and NP-completeness
-- Approximation algorithms
-- Randomized algorithms
-- Geometric algorithms
+- Approximation algorithms, Randomized algorithms, Geometric algorithms
 - Low level techniques for efficient programming
 - Linear programming
 - On-line algorithms
-- Graph algorithms (including maximum flow and matchings)
+- Graph algorithms (including maximum flow and matchings), String algorithms
 - Streaming
-- String algorithms
 
 ## Breath Requirements 
 
