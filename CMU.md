@@ -28,7 +28,7 @@ Categories:
 
 15-451: Algorithm Design and Analysis
 
-*Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take 15-131: **Great Practical Ideas in Computer Science** (Terminal, Vim, Bash, Git, LaTeX) concurrently with this course.
+*Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take 15-131: **Great Practical Ideas in Computer Science** (_Terminal_, _Vim_, _Bash_, _Git_, _LaTeX_) concurrently with this course.
 
 **Students with no prior programming experience take 15-112: Fundamentals of Programming before 15-122.
 
