@@ -93,7 +93,7 @@ Categories:
 
 ## Breath Requirements 
 
-**1. CS**: one course in each of the following categories:
+**1. CS (5 courses)**: one in each category:
 
 - Communications
 - Algorithms & Complexity Elective
@@ -103,11 +103,11 @@ Categories:
 
 These categories have a specific list of 6-11 possible courses.
 
-**2. CS Electives**: two 
+**2. CS Electives (2 courses)** 
 
-**3. Mathematics & Probability**: four (including at least one on probability) 
+**3. Mathematics & Probability (4 courses)**: at least one on probability
 
-**4. Science and Engineering**: four (at least one must have a lab component)
+**4. Science and Engineering (4 courses)**: at least one must have a lab component
 
 **5. Humanities and Arts**: 63 units
 
