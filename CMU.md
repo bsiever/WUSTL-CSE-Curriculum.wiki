@@ -13,7 +13,7 @@ Categories:
 - Computing @ Carnegie Mellon 
 - Free Electives
 
-## Core Courses
+## Core Courses (7-8 courses + Freshman Seminar)
 **15-128: Freshman Immigration Course*** (3 units)
 - historical perspectives in the field 
 - descriptions of research
