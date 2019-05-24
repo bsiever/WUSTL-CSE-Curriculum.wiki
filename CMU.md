@@ -19,6 +19,13 @@ Categories:
 15-122: Principles of Imperative Computation**  (10 units)
 
 15-150: Principles of Functional Programming (12 units)
+- Recursion
+- Specifications and Correctness Proofs
+- Work and Span Analysis
+- Parallelism
+- Polymorphism
+- Higher-order Functions
+- Modular Programming
 
 15-151: Mathematical Foundations for Computer Science
 
