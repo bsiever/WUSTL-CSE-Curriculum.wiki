@@ -16,7 +16,7 @@ Categories:
 ## Core Courses
 15-128: Freshman Immigration Course*
 
-15-122: Principles of Imperative Computation**
+15-122: Principles of Imperative Computation**  (10 units)
 
 15-150: Principles of Functional Programming
 
