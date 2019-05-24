@@ -1,5 +1,7 @@
 ## Overview of CS Major
 
+https://csd.cs.cmu.edu/academic/undergraduate/bachelors-curriculum-admitted-2017
+
 Take a minimum of 360 units.
 
 Categories: 
@@ -59,6 +61,5 @@ These categories have a specific list of 6-11 possible courses.
 
 **8. Free Electives**
 
-https://csd.cs.cmu.edu/academic/undergraduate/bachelors-curriculum-admitted-2017
 
 ## Comparison to and Differences from ACM Core
