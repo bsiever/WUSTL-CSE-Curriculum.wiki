@@ -30,7 +30,7 @@ Categories:
 - Memory
 
 
-**Students with no prior programming experience take **15-112: Fundamentals of Programming** before 15-122.
+**Students with no prior programming experience take **15-112: Fundamentals of Programming** before 15-122:
 
 **15-112: Fundamentals of Programming** (12 units)
 - Problem-Solving with Top-Down Design
@@ -116,6 +116,3 @@ These categories have a specific list of 6-11 possible courses.
 **7. Computing @ Carnegie Mellon** (foundational skills in _information literacy_ and in _safe_, _responsible_ and _effective computing_, focusing on the tools and technologies that are specific to Carnegie Mellon)
 
 **8. Free Electives**
-
-
-## Comparison to and Differences from ACM Core
