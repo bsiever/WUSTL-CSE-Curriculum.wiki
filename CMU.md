@@ -19,7 +19,7 @@ Categories:
 - descriptions of research
 - future trends
 
-*Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take **15-131: Great Practical Ideas in Computer Science** (_Terminal_, _Vim_, _Bash_, _Git_, _LaTeX_) concurrently with this course.
+*Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take **15-131: Great Practical Ideas in Computer Science** (_Terminal_, _Vim_, _Bash_, _Git_, _LaTeX_; 2 units) concurrently with this course.
 
 15-122: Principles of Imperative Computation**  (10 units)
 - Reasoning about code: contracts, invariants, interfaces
