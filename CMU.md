@@ -18,7 +18,7 @@ Categories:
 
 15-150: Principles of Functional Programming
 
-15-151: Mathematical Foundations for Computer Science***
+15-151: Mathematical Foundations for Computer Science
 
 15-210: Parallel and Sequential Data Structures and Algorithms
 
@@ -28,11 +28,10 @@ Categories:
 
 15-451: Algorithm Design and Analysis
 
-*Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take 15-131: Great Practical Ideas in Computer Science concurrently with this course.
+*Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take 15-131: **Great Practical Ideas in Computer Science** concurrently with this course.
 
 **Students with no prior programming experience take 15-112: Fundamentals of Programming before 15-122.
 
-***Transfer students may use 21-127 or 21-128, and CS students needing to repeat 15-151 may use 21-127 if 15-151 is not offered.
 
 ## Breath Requirements 
 
