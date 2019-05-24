@@ -19,6 +19,8 @@ Categories:
 - descriptions of research
 - future trends
 
+*Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take **15-131: Great Practical Ideas in Computer Science** (_Terminal_, _Vim_, _Bash_, _Git_, _LaTeX_) concurrently with this course.
+
 15-122: Principles of Imperative Computation**  (10 units)
 - Reasoning about code: contracts, invariants, interfaces
 - Basic Data Structures and Algorithms: Hash Tables, BST, Linked Lists, Graphs
@@ -26,6 +28,19 @@ Categories:
 - Bit Manipulation
 - Complexity Analysis
 - Memory
+
+
+**Students with no prior programming experience take **15-112: Fundamentals of Programming** before 15-122.
+
+15-112: Fundamentals of Programming (12 units)
+- Problem-Solving with Top-Down Design
+- Testing and Debugging
+- Python Language Constructs
+- Efficiency
+- Algorithm Analysis
+- Graphics and Animations
+- Object-Oriented Programming
+- Recursion
 
 15-150: Principles of Functional Programming (12 units)
 - Recursion
@@ -84,11 +99,6 @@ Categories:
 - Graph algorithms (including maximum flow and matchings)
 - Streaming
 - String algorithms
-
-*Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take **15-131: Great Practical Ideas in Computer Science** (_Terminal_, _Vim_, _Bash_, _Git_, _LaTeX_) concurrently with this course.
-
-**Students with no prior programming experience take 15-112: Fundamentals of Programming before 15-122.
-
 
 ## Breath Requirements 
 
