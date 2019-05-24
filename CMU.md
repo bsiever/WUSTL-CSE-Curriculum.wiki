@@ -2,7 +2,7 @@
 
 https://csd.cs.cmu.edu/academic/undergraduate/bachelors-curriculum-admitted-2017
 
-Take a minimum of 360 units.
+Take a minimum of 360 units. Approximate conversion rate: _1 unit @CSE = 3-4 @CMU_
 
 Categories: 
 - Computer Science
