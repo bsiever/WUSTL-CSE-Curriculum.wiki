@@ -91,7 +91,7 @@ Categories:
 - Graph algorithms (including maximum flow and matchings), String algorithms
 - Streaming
 
-CSD Course List: https://csd.cs.cmu.edu/course-profiles/csd-course-list#fifteen-onehundred
+CSD Course List: https://csd.cs.cmu.edu/course-profiles/csd-course-list
  
 ## Breath Requirements 
 
