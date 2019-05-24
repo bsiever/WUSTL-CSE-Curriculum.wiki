@@ -1,6 +1,7 @@
 ## Overview of CS Major
 
 Take a minimum of 360 units.
+
 Categories: 
 - Computer Science
 - Mathematics/Probability, 
@@ -12,12 +13,19 @@ Categories:
 
 ## Core Courses
 15-128: Freshman Immigration Course*
+
 15-122: Principles of Imperative Computation**
+
 15-150: Principles of Functional Programming
+
 15-151: Mathematical Foundations for Computer Science***
+
 15-210: Parallel and Sequential Data Structures and Algorithms
+
 15-213: Introduction to Computer Systems
+
 15-251: Great Ideas in Theoretical Computer Science
+
 15-451: Algorithm Design and Analysis
 
 *Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take 15-131: Great Practical Ideas in Computer Science concurrently with this course.
@@ -36,7 +44,9 @@ Categories:
 - Software Systems Elective 
 - Applications Elective 
 
-2. CS electives: two 
+These categories have a specific list of 6-11 possible courses.
+
+2. CS Electives: two 
 
 3. Mathematics & Probability: four (including at least one on probability) 
 
@@ -50,6 +60,6 @@ Categories:
 
 8. Free Electives
 
-## Tracks (if any)
+https://csd.cs.cmu.edu/academic/undergraduate/bachelors-curriculum-admitted-2017
 
 ## Comparison to and Differences from ACM Core
