@@ -93,7 +93,7 @@ Categories:
 
 CSD Course List: https://csd.cs.cmu.edu/course-profiles/csd-course-list
  
-## Breath Requirements 
+## Breadth Requirements 
 
 **1. CS (5 courses)**: one in each category:
 
