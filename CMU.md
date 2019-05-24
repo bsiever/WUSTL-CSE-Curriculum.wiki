@@ -35,7 +35,7 @@ Categories:
 
 ## Breath Requirements 
 
-1. CS: one course in each of the following categories: 
+**1. CS**: one course in each of the following categories:
 
 - Communications
 - Algorithms & Complexity Elective
@@ -45,19 +45,19 @@ Categories:
 
 These categories have a specific list of 6-11 possible courses.
 
-2. CS Electives: two 
+**2. CS Electives**: two 
 
-3. Mathematics & Probability: four (including at least one on probability) 
+**3. Mathematics & Probability**: four (including at least one on probability) 
 
-4. Science and Engineering: four (at least one must have a lab component)
+**4. Science and Engineering**: four (at least one must have a lab component)
 
-5. Humanities and Arts: 63 units
+**5. Humanities and Arts**: 63 units
 
-6. Required Minor/Concentration (can also be a second major/dual degree; counts towards requirements listed under 4. and 5.)
+**6. Required Minor/Concentration** (can also be a second major/dual degree; counts towards requirements listed under 4. and 5.)
 
-7. Computing @ Carnegie Mellon (foundational skills in information literacy and in safe, responsible and effective computing, focusing on the tools and technologies that are specific to Carnegie Mellon)
+**7. Computing @ Carnegie Mellon** (foundational skills in _information literacy_ and in _safe_, _responsible_ and _effective computing_, focusing on the tools and technologies that are specific to Carnegie Mellon)
 
-8. Free Electives
+**8. Free Electives**
 
 https://csd.cs.cmu.edu/academic/undergraduate/bachelors-curriculum-admitted-2017
 
