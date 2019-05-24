@@ -1,5 +1,7 @@
 # Course Descriptions 
 
+https://cse.wustl.edu/undergraduate/programs/Pages/bs-in-computer-science.aspx
+
 | Course | Title | Description | Units | Pre-reqs | 
 |--------|-------|-------------|-------|----------|
 |CSE131 | Introduction to Computer Science | An introduction to software concepts and implementation, emphasizing problem solving through abstraction and decomposition. Introduces processes and algorithms, procedural abstraction, data abstraction, encapsulation, and object-oriented programming. Recursion, iteration, and simple data structures are covered. Concepts and skills are mastered through programming projects, many of which employ graphics to enhance conceptual understanding. Java, an object-oriented programming language, is the vehicle of exploration. Active-learning sessions are conducted in a studio setting in which students interact with each other and the professor to solve problems collaboratively. Prerequisites: Comfort with algebra and geometry at the high school level is assumed. Patience, good planning, and organization will promote success. | 3 | None |
