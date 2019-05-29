@@ -1,6 +1,9 @@
 ## Background
 The curriculum review and a possible redesign is a great opportunity for us to make our curriculum more inclusive and/or **_highlight/market_** the things we already do in that regard!
 
+## What are our numbers? 
+Can we find out some statistics on who is pursuing CS minors/majors broken down by gender/ethnicity? 
+
 ## Berkley and Standford Examples
 [[https://www.mercurynews.com/2018/04/16/forget-techs-bad-bros-stanford-berkeley-boost-female-computing-grads/](https://www.mercurynews.com/2018/04/16/forget-techs-bad-bros-stanford-berkeley-boost-female-computing-grads/)]
 
