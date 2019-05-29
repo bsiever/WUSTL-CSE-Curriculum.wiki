@@ -9,28 +9,28 @@
 
 ## Required courses:
 ### CS Foundation 
-* CS42 or CS60 (3 CR): Principles of Computer Science   
-** CS42 for students w/previous experience; CS60 for others (taken following CS5)   
-** WUSTL equivalent: CSE 131   
-* Math 55 (3 CR): Discrete Math   
-** emphasis on rigorous proofs   
-** WUSTL equivalent: CSE 240   
-* CS70 (3 CR): Data Structures and Program Development   
-** WUSTL equivalent: CSE 247   
-* CS81 (3 CR): Computability and Logic   
-** WUSTL equivalent: CSE 547T?   
+1. CS42 or CS60 (3 CR): Principles of Computer Science   
+* CS42 for students w/previous experience; CS60 for others (taken following CS5)   
+* WUSTL equivalent: CSE 131   
+2. Math 55 (3 CR): Discrete Math   
+* emphasis on rigorous proofs   
+* WUSTL equivalent: CSE 240   
+3. CS70 (3 CR): Data Structures and Program Development   
+* WUSTL equivalent: CSE 247   
+4. CS81 (3 CR): Computability and Logic   
+* WUSTL equivalent: CSE 547T?   
 
 ### CS Kernel
-* CS 105 (3 CR): Computer Systems   
-** WUSTL equivalent: CSE 361S   
-* CS 121 (3 CR): Software Development   
-** WUSTL equivalent: CSE 437S?   
-* CS 131 (3 CR): Programming Languages   
-** WUSTL equivalent: CSE 425   
-* CS 140 (3 CR): Algorithms   
-** DP, divide-and-conquer, network flows, NP-completeness, parallel algs, approximation algs, etc.   
-** implementations are part of coursework   
-** WUSTL equivalent: CSE 347   
+1. CS 105 (3 CR): Computer Systems   
+* WUSTL equivalent: CSE 361S   
+2. CS 121 (3 CR): Software Development   
+* WUSTL equivalent: CSE 437S?   
+3. CS 131 (3 CR): Programming Languages   
+* WUSTL equivalent: CSE 425   
+4. CS 140 (3 CR): Algorithms   
+* DP, divide-and-conquer, network flows, NP-completeness, parallel algs, approximation algs, etc.   
+* implementations are part of coursework   
+* WUSTL equivalent: CSE 347   
 
 ### CS Electives   
 * choose 9 units from among list of 24 1-3 CR classes   
