@@ -11,7 +11,7 @@
       - Content
       - Pedagogy / Delivery
    2. Propose "Required" content
-   3. Propose learning outcomes
+   3. Propose learning outcomes (helpful tips on [Learning Outcomes](https://citl.indiana.edu/teaching-resources/course-design/developing-learning-outcomes/))
 4. Sub-group for "addition / removal" consideration (short of program overhaul)
 
 
