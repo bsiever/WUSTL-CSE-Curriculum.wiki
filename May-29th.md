@@ -20,8 +20,31 @@
 
 Subgroups
 ## 131
+- Bill 
+- Ron 
+- Doug
 ## 132 
+- Bill 
+- Doug
+- Jon
 ## 240
+- Todd
+- Marion 
+- Steve
 ## 247 
+- Steve 
+- Ron 
+- Kunal
 ## 332S 
+- Jon 
+- Doug
+- Bill
 ## 347
+- Steve 
+- Ron
+- Kunal
+## Math Requirements (Prob & Stat; Matrix/Linear; Calc Sequence??)
+- Marion
+- Todd 
+- Jon
+- Kunal???
