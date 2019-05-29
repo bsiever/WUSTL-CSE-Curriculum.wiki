@@ -11,7 +11,7 @@ CS 25200	|Systems Programming	|4	|4
 Purdue | Wash U
 |-----|-----|
 CS 18000| 131 + OO + GUI
-CS 18200	| 347, 240 survey course
+CS 18200	| 240 with lots of proofs
 CS 24000	| kind of 332 maybe?
 CS 25000	| 362
 CS 25100	| 247
