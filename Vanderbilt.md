@@ -25,7 +25,7 @@ Core
 - EECE 2116 Digital Logic [ CSE 260 ]
 - EECE 2166L Presumably the lab for Digital Logic
 - CS 2231 Computer organization [ CSE 361S ]
-- CS 3281 OS Principles I [ CSE 431S ]
+- CS 3281 OS Principles I [ CSE 422S ]
 - CS 2212 Discrete Structures [ CSE 240 ]
 - CS 3250 Algorithms [ CSE 347 ]
 
