@@ -11,8 +11,8 @@ CS 25200	|Systems Programming	|4	|4
 Purdue | Wash U
 |-----|-----|
 CS 18000| 131 + OO + GUI
-CS 18200	| 240
-CS 24000	| kind of 332 maybe?
+CS 18200	| 240 + some 132
+CS 24000	| kind of 332 maybe? + 132
 CS 25000	| 362
 CS 25100	| 247
 CS 25200	| OS but also SQL/git/SE
