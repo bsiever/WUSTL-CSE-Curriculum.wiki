@@ -1,9 +1,8 @@
 ## Background
 The curriculum review and a possible redesign is a great opportunity for us to make our curriculum more inclusive and/or **_highlight/market_** the things we already do in that regard!
 
-## Berkley and Standfor Examples
-
-[https://www.mercurynews.com/2018/04/16/forget-techs-bad-bros-stanford-berkeley-boost-female-computing-grads/]
+## Berkley and Standford Examples
+[[https://www.mercurynews.com/2018/04/16/forget-techs-bad-bros-stanford-berkeley-boost-female-computing-grads/](https://www.mercurynews.com/2018/04/16/forget-techs-bad-bros-stanford-berkeley-boost-female-computing-grads/)]
 
 - Berkeley added introductory data science and computer science courses _specifically aimed at students with no prior programming experience_.
 
