@@ -4,11 +4,7 @@
 
 - 11 significant courses plus a 1 credit intro to CS for Freshman
 
-- Three of the CS courses must be chosen from a single focus area 
-     - Focus Areas:  Software Foundations, Algorithms and Models of Computation, Intelligence and Big Data, Human and Social Impact, Media, High-Performance Computing, Distributed Systems and Security, Machines
-     
-- 18 additional units in electives (~6 courses over core)
-- 6 units in advanced electives  (2 400 level courses)
+
 
 ## Brief summary of [Core CS courses / description](https://cs.illinois.edu/academics/undergraduate/degree-program-options/bs-computer-science-engineering#flowchart-planning):
 - CS100: 1 CR (1-0)  Intro to CS as a field and career (Recommended but not required)
@@ -16,7 +12,7 @@
     - Opportunities to enrich the CS degree and make progress towards a career
     - Introduction to the areas in CS covered in our department, the courses and research associated with those areas
     - Introduction to the overlap of CS and the research done in our partner departments in the CS+X program
-    - WUSTL Comparable: ?
+    - WUSTL Comparable:?
 - CS125: 4 CR (3-2) Introduction to Computer Science
     - Basic concepts in computing and fundamental techniques for solving computational problems
     - Uses Java and Android Developer Studio
@@ -73,6 +69,15 @@
 - Terms are 16 weeks
 
 ## Notes of program requirements beyond core courses (breadth/depth requirements)
+
+- At least six additional courses must be selected to complete the technical electives requirement
+
+- Three of the CS electives must be chosen from a single focus area 
+     - Focus Areas:  Software Foundations, Algorithms and Models of Computation, Intelligence and Big Data, Human and Social Impact, Media, High-Performance Computing, Distributed Systems and Security, Machines
+
+- One of the six electives must satisfy the team project requirement.     
+
+- 6 units in advanced electives  (2 400 level courses)
 
 - Misc. other courses 
   - Several math courses (Calc I - III, Applied Linear Algebra).
