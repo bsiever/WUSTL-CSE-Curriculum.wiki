@@ -5,7 +5,7 @@
 - 11 significant courses plus a 1 credit intro to CS for Freshman
 
 - Three of the CS courses must be chosen from a single focus area 
-     - Focus Areas:  Software Foundations, Algorithms and Models of Computation, Intelligence and Big Data, Human and Social Impact, Media, High Performance Computing, Distributed Systems and Security, Machines
+     - Focus Areas:  Software Foundations, Algorithms and Models of Computation, Intelligence and Big Data, Human and Social Impact, Media, High-Performance Computing, Distributed Systems and Security, Machines
      
 - 18 additional units in electives (~6 courses over core)
 - 6 units in advanced electives  (2 400 level courses)
@@ -15,7 +15,7 @@
     - Overview of programs in the Department, College and University that they can use for extra help
     - Opportunities to enrich the CS degree and make progress towards a career
     - Introduction to the areas in CS covered in our department, the courses and research associated with those areas
-    - Introduction to the overlap of CS and the research done in our partner depratments in the CS+X program
+    - Introduction to the overlap of CS and the research done in our partner departments in the CS+X program
     - WUSTL Comparable: ?
 - CS125: 4 CR (3-2) Introduction to Computer Science
     - Basic concepts in computing and fundamental techniques for solving computational problems
@@ -25,9 +25,9 @@
 - CS126: 3 CR (0-3) Software Design Studio
     - Fundamental principles and techniques of software development (Patterns, MVC)
     - Design, documentation, testing, and debugging software, with a significant emphasis on code review.
-    - Continues to use JAVA and Android Dev Studio
+    - Continues to use Java and Android Dev Studio
     - Course link: [https://courses.engr.illinois.edu/cs126/sp2019/] (https://courses.engr.illinois.edu/cs126/sp2019/)
-    - WUSTL Comparbale: CSE132?
+    - WUSTL Comparable: CSE132?
 - CS173: 3 CR (3-0) Discrete Structures
     - Discrete mathematical structures frequently encountered in the study of Computer Science. Sets, propositions, Boolean algebra, induction, recursion, relations, functions, and graphs.
     - Course link: [https://courses.engr.illinois.edu/cs173/sp2019/](https://courses.engr.illinois.edu/cs173/sp2019/)
@@ -72,7 +72,7 @@
 - Courses units are described in 2 parts: (X-Y) X is class hours, Y is lab hours.  
 - Terms are 16 weeks
 
-## (Optional) Notes of program requirements beyond core courses (breadth/depth requirements)
+## Notes of program requirements beyond core courses (breadth/depth requirements)
 
 - Misc. other courses 
   - Several math courses (Calc I - III, Applied Linear Algebra).
