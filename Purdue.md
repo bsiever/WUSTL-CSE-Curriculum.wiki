@@ -1,4 +1,5 @@
 Course |	Title|	Credits|	Semester
+|---|---|---|---|
 CS 18000|	Problem Solving and Object-Oriented Programming|	4	|1
 CS 18200	|Foundations of Computer Science	|3	|2
 CS 24000	|Programming in C	|3	|2
