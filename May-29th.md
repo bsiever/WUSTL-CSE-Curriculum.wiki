@@ -1,0 +1,26 @@
+# Agenda
+
+## Themes
+- Continue exploration of "situational awareness" (what's in Peer programs)
+
+## Agenda
+1. Quick individual overviews of peers' cores
+2. Discussion of core(s)
+3. Identify Sub-groups to review our individual classes
+   1. Compare with comparable courses at peers
+      - Content
+      - Pedagogy / Delivery
+   2. Propose "Required" content
+   3. Propose learning outcomes
+4. Sub-group for "addition / removal" consideration (short of program overhaul)
+
+
+# Minutes
+
+Subgroups
+## 131
+## 132 
+## 240
+## 247 
+## 332S 
+## 347
