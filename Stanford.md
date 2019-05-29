@@ -1,5 +1,5 @@
 # [Overview](https://cs.stanford.edu/degrees/undergrad/Requirements.shtml)
-The major consists of 6 core courses, followed by 4-5 courses in a focused track(this is interesting) + 2-4 elective courses + a senior project requirement
+The major consists of 6 core courses, followed by 4-5 courses in a focused track(this is interesting) + 2-4 elective courses + a senior project requirement. The core seems to cover more systems programming than here at WashU.
 ## 6 core courses:
 ### Systems courses
 1. Programming Abstractions (CS106B or CS106X)
