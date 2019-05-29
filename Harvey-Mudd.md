@@ -4,7 +4,7 @@
 # [Overview of CS major](https://www.cs.hmc.edu/program/cs-major)
 * Coursework: 4 foundation courses, 4 "kernel" courses, 3 electives
 * Clinic: 2-semester capstone project done senior year (externally sponsored)
-* Colloquium: weekly; required both semesters for junior and senior years
+* Colloquium: weekly; required both semesters for juniors and seniors
 * [Course precedence diagram](https://www.cs.hmc.edu/program/course-precedence)
 
 ## Required courses:
