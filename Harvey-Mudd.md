@@ -9,25 +9,25 @@
 
 ## Required courses:
 ### CS Foundation 
-1. CS42 or CS60 (3 CR): Principles of Computer Science   
-* CS42 for students w/previous experience; CS60 for others (taken following CS5)   
+1. [CS 42](https://www.cs.hmc.edu/program/course-descriptions/#cs42) or [CS60](https://www.cs.hmc.edu/program/course-descriptions/#cs60) (3 CR): Principles of Computer Science   
+* CS 42 for students w/previous experience; CS 60 for others (taken following CS5)   
 * WUSTL equivalent: CSE 131   
-2. Math 55 (3 CR): Discrete Math   
+2. [Math 55](http://www.math.hmc.edu/program/courses/descriptions/#math55) (3 CR): Discrete Math   
 * emphasis on rigorous proofs   
 * WUSTL equivalent: CSE 240   
-3. CS70 (3 CR): Data Structures and Program Development   
+3. [CS 70](https://www.cs.hmc.edu/program/course-descriptions/#cs70) (3 CR): Data Structures and Program Development   
 * WUSTL equivalent: CSE 247   
-4. CS81 (3 CR): Computability and Logic   
+4. [CS 81](https://www.cs.hmc.edu/program/course-descriptions/#cs81) (3 CR): Computability and Logic   
 * WUSTL equivalent: CSE 547T?   
 
 ### CS Kernel
-1. CS 105 (3 CR): Computer Systems   
+1. [CS 105](https://www.cs.hmc.edu/program/course-descriptions/#cs105) (3 CR): Computer Systems   
 * WUSTL equivalent: CSE 361S   
-2. CS 121 (3 CR): Software Development   
+2. [CS 121](https://www.cs.hmc.edu/program/course-descriptions/#cs121) (3 CR): Software Development   
 * WUSTL equivalent: CSE 437S?   
-3. CS 131 (3 CR): Programming Languages   
+3. [CS 131](https://www.cs.hmc.edu/program/course-descriptions/#cs131) (3 CR): Programming Languages   
 * WUSTL equivalent: CSE 425   
-4. CS 140 (3 CR): Algorithms   
+4. [CS 140](https://www.cs.hmc.edu/program/course-descriptions/#cs140) (3 CR): Algorithms   
 * DP, divide-and-conquer, network flows, NP-completeness, parallel algs, approximation algs, etc.   
 * implementations are part of coursework   
 * WUSTL equivalent: CSE 347   
