@@ -1,5 +1,5 @@
 ## Background
-The curriculum review and a possible redesign is a great opportunity for us to make our curriculum more inclusive and/or **_highlight/market_** the things we do in that regard!
+The curriculum review and a possible redesign is a great opportunity for us to make our curriculum more inclusive and/or **_highlight/market_** the things we already do in that regard!
 
 ## Berkley and Standfor Examples
 
