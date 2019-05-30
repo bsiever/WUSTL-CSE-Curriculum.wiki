@@ -20,6 +20,7 @@ Categories:
 - historical perspectives in the field 
 - descriptions of research
 - future trends
+
 WashU: CSE131R (not required?)
 
 *Students with no prior experience with software tools (editors, scripting, code management, etc.) are encouraged to take **15-131: Great Practical Ideas in Computer Science** (_Terminal_, _Vim_, _Bash_, _Git_, _LaTeX_; 2 units) concurrently with this course.
@@ -33,6 +34,7 @@ WashU: CSE131R (not required?)
 - Graphics and Animations
 - Object-Oriented Programming
 - Recursion
+
 WashU: CSE131
 
 **15-122: Principles of Imperative Computation****  (10 units)
@@ -42,6 +44,7 @@ WashU: CSE131
 - Bit Manipulation
 - Complexity Analysis
 - Memory
+
 WashU: basics of CSE131, CSE247, CSE332
 
 **Students with _no prior programming experience_ take **15-112: Fundamentals of Programming** before 15-122:
@@ -55,6 +58,7 @@ WashU: basics of CSE131, CSE247, CSE332
 - Polymorphism
 - Higher-order Functions
 - Modular Programming
+
 WashU: ??
 
 **15-151: Mathematical Foundations for Computer Science** (10 units)
@@ -63,6 +67,7 @@ WashU: ??
 - Functions and Sets
 - Combinatorics
 - Probability
+
 WashU: CSE240
 
 **15-210: Parallel and Sequential Data Structures and Algorithms** (12 units)
@@ -70,6 +75,7 @@ WashU: CSE240
 - Parallel algorithms, Parallel data structures
 - Analyzing costs by solving recurrences
 - Randomized algorithms, Graph algorithms
+
 WashU: CSE231?
 
 **15-213: Introduction to Computer Systems** (12 units)
@@ -78,6 +84,7 @@ WashU: CSE231?
 - Computer arithmetic
 - Memory organization and management
 - Networking technology and protocols, Supporting concurrent computation
+
 WashU: CSE361
 
 **15-251: Great Ideas in Theoretical Computer Science** (12 units)
@@ -89,6 +96,7 @@ WashU: CSE361
 - Probability theory
 - Randomized computation
 - Cryptography
+
 WashU: CSE347
 
 **15-451: Algorithm Design and Analysis** (12 units)
@@ -100,6 +108,7 @@ WashU: CSE347
 - On-line algorithms
 - Graph algorithms (including maximum flow and matchings), String algorithms
 - Streaming
+
 WashU: CSE541T (?)
 
 CSD Course List: https://csd.cs.cmu.edu/course-profiles/csd-course-list
