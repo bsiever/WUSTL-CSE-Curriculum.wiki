@@ -7,7 +7,7 @@
 ### Content:
 
 #### Identified Missing Content
-
+_I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 
 ## Matrix/Linear Algebra (Marion)
@@ -19,7 +19,7 @@
 ### Content:
 
 #### Identified Missing Content
-
+_I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 
 
@@ -32,3 +32,4 @@
 ### Content:
 
 #### Identified Missing Content
+_I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
