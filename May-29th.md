@@ -43,7 +43,7 @@ Subgroups
 - Steve 
 - Ron
 - Kunal
-## Math Requirements (Prob & Stat; Matrix/Linear; Calc Sequence??)
+## [Math Requirements](https://github.com/bsiever/WUSTL-CSE-Curriculum/wiki/Math-Requirements) (Prob & Stat; Matrix/Linear; Calc Sequence??)
 - Marion
 - Todd 
 - Jon
