@@ -12,9 +12,25 @@ _I suggest that after we identified the content, we can have a small targeted su
 
 ## Matrix/Linear Algebra (Marion)
 
-#### WashU Courses: MATH 309 (others: ?)
+#### WashU Courses: MATH 309 (others: ?[ESE318](https://www.coursicle.com/wustl/courses/ESE/318/))
+SPRING 2019:
+- Linear Equations
+- Matrices, Matrix Operations, Inverse, Determinant, Cramer's Rule, Matrix Rank
+- Vector Spcaes, Basis, Basis Change, Inner Product Space
+- Gram-Schmidt, Orthogonal Complement
+- Linear Transformations, Matrices for LTs, Kernel, Range, Transition Matrix, Similarity
+- Eigenvalues and Eigenvectors, Diagonalization/Spectral Theorem
+- Symmetric Matrices
+- Complex Numbers, Division, Polar Form, Complex Vector/Inner Product Spaces
+- DeMoivre’s Theorem
+- Systems of Linear Differential Equations 
+- Quadratic Forms
+- Unitary Matrices, Hermitian Matrices, Diagonalization
 
-#### Required By: 
+Other semesters: 
+- Fall 2018: Quadratic Forms, Singular Value Decomposition (SVD)
+
+#### Required By: cse416a, cse417t, cse517a, cse515t, cse518a, cse559a, cse543t
 
 ### Content:
 
@@ -50,4 +66,3 @@ List course(s) below and indicate if or to what extend the above courses cover t
 
 
 #### Others to be added
-
