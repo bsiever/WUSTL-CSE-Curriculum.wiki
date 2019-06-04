@@ -13,7 +13,7 @@ _I suggest that after we identified the content, we can have a small targeted su
 ## Matrix/Linear Algebra (Marion)
 
 #### WashU Courses: MATH 309 (others: ?[ESE318](https://www.coursicle.com/wustl/courses/ESE/318/))
-SPRING 2019:
+[SPRING 2019](https://wustl.app.box.com/s/a6waxt7v8r9sba6tyz4nclsrx0qo6w2m):
 - Linear Equations
 - Matrices, Matrix Operations, Inverse, Determinant, Cramer's Rule, Matrix Rank
 - Vector Spcaes, Basis, Basis Change, Inner Product Space
