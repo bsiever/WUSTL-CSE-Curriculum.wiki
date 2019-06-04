@@ -13,6 +13,10 @@ _I suggest that after we identified the content, we can have a small targeted su
 ## Matrix/Linear Algebra (Marion)
 
 #### WashU Courses: MATH 309 (others: ?[ESE318](https://www.coursicle.com/wustl/courses/ESE/318/))
+
+#### Required By: cse416a, cse417t, cse468t, cse517a, cse518a, cse559a, cse543t, cse586a
+
+### Content:
 [SPRING 2019](https://wustl.app.box.com/s/a6waxt7v8r9sba6tyz4nclsrx0qo6w2m):
 - Linear Equations
 - Matrices, Matrix Operations, Inverse, Determinant, Cramer's Rule, Matrix Rank
@@ -30,9 +34,6 @@ _I suggest that after we identified the content, we can have a small targeted su
 Other semesters: 
 - [Fall 2018](https://www.math.wustl.edu/~matkerr/309/): Quadratic Forms, Singular Value Decomposition (SVD)
 
-#### Required By: cse416a, cse417t, cse468t, cse517a, cse518a, cse559a, cse543t, cse586a
-
-### Content:
 
 #### Identified Missing Content
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
