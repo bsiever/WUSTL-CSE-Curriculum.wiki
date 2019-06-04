@@ -30,7 +30,7 @@ _I suggest that after we identified the content, we can have a small targeted su
 Other semesters: 
 - [Fall 2018](https://www.math.wustl.edu/~matkerr/309/): Quadratic Forms, Singular Value Decomposition (SVD)
 
-#### Required By: cse416a, cse417t, cse517a, cse515t, cse518a, cse559a, cse543t
+#### Required By: cse416a, cse417t, cse468t, cse517a, cse518a, cse559a, cse543t, cse586a
 
 ### Content:
 
