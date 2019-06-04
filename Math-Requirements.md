@@ -28,7 +28,7 @@ SPRING 2019:
 - Unitary Matrices, Hermitian Matrices, Diagonalization
 
 Other semesters: 
-- Fall 2018: Quadratic Forms, Singular Value Decomposition (SVD)
+- [Fall 2018](https://www.math.wustl.edu/~matkerr/309/): Quadratic Forms, Singular Value Decomposition (SVD)
 
 #### Required By: cse416a, cse417t, cse517a, cse515t, cse518a, cse559a, cse543t
 
