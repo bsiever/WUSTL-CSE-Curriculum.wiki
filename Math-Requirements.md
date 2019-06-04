@@ -38,16 +38,16 @@ _I suggest that after we identified the content, we can have a small targeted su
 ## What math content do our courses need? 
 List course(s) below and indicate if or to what extend the above courses cover the needs. 
 
-### CSE347
+#### CSE347
 
-### CSE417T
+#### CSE417T
 
-### CSE517A
+#### CSE517A
 
-### CSE515T
+#### CSE515T
 
-### CSE559
+#### CSE559
 
 
-### Others to be added
+#### Others to be added
 
