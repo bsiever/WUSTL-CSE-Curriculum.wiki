@@ -38,7 +38,8 @@ Other semesters:
 #### Identified Missing Content
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
-
+- Applications that showcase usefulness of mathematical concepts in CS, such as clustering, dimensionality reduction, network centrality, cosine similarity, ... 
+- ... ?
 
 ## Calc Series (Jon)
 
