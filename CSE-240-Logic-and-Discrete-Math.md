@@ -9,9 +9,59 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 
 # Assigned: Todd
 
-- Vanderbilt
-- UIUC
-- MIT
+- UIUC [CS173 Course Profile](https://cs.illinois.edu/courses/profile/CS173) and [Spring 2019 Calendar](https://courses.engr.illinois.edu/cs173/sp2019/B-lecture/Lectures/index.html)
+  - Content Covered
+    - logic and proofs
+    - number theory
+    - sets and collections of sets
+    - relations
+    - functions
+    - graphs
+    - Induction and recursive definition
+    - trees
+    - big-O, algorithms, NP
+    - state diagrams
+    - countability
+  - Delivery 
+    - Lecture twice a week (75 minutes) and a discussion session once a week (50 minutes)
+
+  - Learning Outcomes/Goals
+    - Predicate logic: determine the truth of statements,
+    - perform simple transformations (esp. negation)
+    - accurately apply formal definitions (esp. vacuous truth cases, attention to variable types and scope)
+    - Write literate proofs using straightforward application of standard outlines (direct, contrapositive, contradiction, upper/lower bounds)
+    - Write inductive proofs, including proofs on trees
+    - State and apply basic definitions, facts, and notation for commonly used discrete math constructs
+    - Derive big-O running time for simple pseudocode examples,recursive examples. Includes finding closed-forms for recursively-defined formulas using unrolling and recursion trees
+    - Classify examples the complexity of very simple examples in terms of countable versus uncountable, polynomial versus exponential, decidable versus undecidable 
+
+
+
+- Vanderbilt 
+   - Content Covered
+       - An introduction to sets, relations, functions
+       - Basic counting techniques
+       - Permutations, combinations
+       - Graphs
+       - Recurrence relations
+       - Simple analysis of algorithms, O-notation
+       - Boolean algebra, propositional calculus, and numeric representation
+   - Delivery 
+       - Lecture 3 times a week (50 minutes)
+   - Learning Outcomes/Goals
+       - None specified
+
+
+- MIT [6.042](https://courses.csail.mit.edu/6.042/spring18/)
+   - Content Covered
+      - Fundamental concepts of mathematics: definitions, proofs, sets, functions
+      - Discrete structures: elementary number theory, graphs, counting
+      - Discrete probability theory
+   - Delivery 
+      - Lecture 3 times a week (50 minutes) students work in teams in a flipped classroom 
+   - [Learning Outcomes and Goals](https://courses.csail.mit.edu/6.042/spring18/objectives.shtml)
+
+
 
 # Assigned: Steve
 
