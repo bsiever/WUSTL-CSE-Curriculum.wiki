@@ -65,7 +65,7 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 
 # Assigned: Steve
 
-- Harvey Mudd: Math 55 Discrete Math [Fall 2018 course page](https://www.math.hmc.edu/~orrison/math55/index.html)   
+- Harvey Mudd: Math 55 Discrete Math [Spring 2018 course page](https://www.math.hmc.edu/~orrison/math55/index.html)   
   * Content covered   
     - combinatorics (sets, relations, lists, multisets, Pigeonhole, binomial coefficients, induction, Cantor's Thm)     
     - number theory (Euclid's GCD, mod arithmetic, factoring, Fermat's Little Thm, RSA)    
@@ -74,10 +74,15 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
     - unclear, but 3.0 unit course, seems to have a class project      
   * Learning outcomes   
     - not explicitly stated, but "emphasis on proofs and creative problem-solving"   
-- Cal Tech   
+- Cal Tech: Ma/CS 6a Discrete Math [Fall 2016-17 course page](http://www.math.caltech.edu/~2016-17/1term/ma006a/)   
   * Content covered   
+    * Crypto (congruences, primality testing, generating fcns, RSA)   
+    * Combinatorics (counting, permutations/combinations, groups, isomorphisms, partitions)   
+    * Graph theory (BFS, Eulerian cycles, coloring, trees, matching, bipartiteness, flows)   
   * Pedagogy/delivery   
+    * 3 1-hr lectures/week   
   * Learning outcomes   
+    * None listed   
 - Purdue   
   * Content covered   
   * Pedagogy/delivery   
