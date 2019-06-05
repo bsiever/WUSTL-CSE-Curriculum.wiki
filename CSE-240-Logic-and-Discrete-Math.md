@@ -74,17 +74,28 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
     - unclear, but 3.0 unit course, seems to have a class project      
   * Learning outcomes   
     - not explicitly stated, but "emphasis on proofs and creative problem-solving"   
+
 - Cal Tech: Ma/CS 6a Discrete Math [Fall 2016-17 course page](http://www.math.caltech.edu/~2016-17/1term/ma006a/)   
   * Content covered   
     * Crypto (congruences, primality testing, generating fcns, RSA)   
     * Combinatorics (counting, permutations/combinations, groups, isomorphisms, partitions)   
     * Graph theory (BFS, Eulerian cycles, coloring, trees, matching, bipartiteness, flows)   
   * Pedagogy/delivery   
-    * 3 1-hr lectures/week   
+    * 3 1-hr lectures per week   
   * Learning outcomes   
     * None listed   
-- Purdue   
-  * Content covered   
+- Purdue: CS 182 Foundations of Computer Science [Spring 2019 website](https://www.cs.purdue.edu/homes/pdrineas/documents/CS182-Spring2019/index.html)      
+  * Content covered (from [canonical syllabus](https://www.cs.purdue.edu/academic-programs/courses/canonical/cs182.html))      
+    * Logic, proofs, Boolean logic   
+    * Sets, fcns, relations   
+    * Sequences & sums
+    * Number representations (floating-pt, precision vs. accuracy)   
+    * Counting, permutations, combinations, basic probability   
+    * Algorithm fundamentals (running time)   
+    * Graphs and trees   
+    * Proof techniques (induction, construction, contradiction, diagonalization)   
+    * Crypto (number theory, RSA)   
+    * Languages, expressions, NFAs, DFAs, Turing machines, halting problem, P vs. NP   
   * Pedagogy/delivery   
   * Learning outcomes   
 
