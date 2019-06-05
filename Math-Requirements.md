@@ -3,6 +3,7 @@
 #### WashU Courses: ESE 326 (others: ?)
 
 #### Required By: 
+CSE 416A, CSE 417T, CSE 511A, CSE 514A, CSE 516A, CSE 518A, CSE 538T, CSE 577M
 
 ### Content:
 [Fall 2017](https://acadinfo.wustl.edu/syllabus/syllabus/201705/E/E35/326/01):
