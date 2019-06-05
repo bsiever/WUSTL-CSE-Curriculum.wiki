@@ -96,8 +96,10 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
     * Proof techniques (induction, construction, contradiction, diagonalization)   
     * Crypto (number theory, RSA)   
     * Languages, expressions, NFAs, DFAs, Turing machines, halting problem, P vs. NP   
-  * Pedagogy/delivery   
+  * Pedagogy/delivery 
+    * 2 1.25-hr lectures, 1 (?) optional problem-solving session per week     
   * Learning outcomes   
+    * None stated in syllabus   
 
 # Assigned: Marion
 - Stanford
