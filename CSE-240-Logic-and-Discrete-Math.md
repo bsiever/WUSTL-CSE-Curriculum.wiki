@@ -16,11 +16,17 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 # Assigned: Steve
 
 - Harvey Mudd   
-* * Content covered   
--- Pedagogy/delivery   
--- Learning outcomes   
+  * Content covered   
+  * Pedagogy/delivery   
+  * Learning outcomes   
 - Cal Tech   
+  * Content covered   
+  * Pedagogy/delivery   
+  * Learning outcomes   
 - Purdue   
+  * Content covered   
+  * Pedagogy/delivery   
+  * Learning outcomes   
 
 # Assigned: Marion
 - Stanford
