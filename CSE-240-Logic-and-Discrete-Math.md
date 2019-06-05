@@ -14,12 +14,13 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 - MIT
 
 # Assigned: Steve
-- Harvey Mudd
--- Content covered
--- Pedagogy/delivery
--- Learning outcomes
-- Cal Tech
-- Purdue
+
+- Harvey Mudd   
+-- Content covered   
+-- Pedagogy/delivery   
+-- Learning outcomes   
+- Cal Tech   
+- Purdue   
 
 # Assigned: Marion
 - Stanford
