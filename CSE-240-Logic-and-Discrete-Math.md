@@ -65,10 +65,15 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 
 # Assigned: Steve
 
-- Harvey Mudd   
+- Harvey Mudd: Math 55 Discrete Math [Fall 2018 course page](https://www.math.hmc.edu/~orrison/math55/index.html)   
   * Content covered   
-  * Pedagogy/delivery   
+    - combinatorics (sets, relations, lists, multisets, Pigeonhole, binomial coefficients, induction, Cantor's Thm)     
+    - number theory (Euclid's GCD, mod arithmetic, factoring, Fermat's Little Thm, RSA)    
+    - graph theory (graphs, coloring, planar graphs, trees, partial orderings, projects on posets)   
+  * Pedagogy/delivery
+    - unclear, but 3.0 unit course, seems to have a class project      
   * Learning outcomes   
+    - not explicitly stated, but "emphasis on proofs and creative problem-solving"   
 - Cal Tech   
   * Content covered   
   * Pedagogy/delivery   
