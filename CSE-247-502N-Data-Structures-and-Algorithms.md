@@ -1,4 +1,4 @@
-This page is a place to collect info to guide our discussion of our course's curriculum.
+This page is a place to collect info to guide our discussion of 247's curriculum.
 
 # WUSTL course
 * [CSE 247/502N Spring 2019 website](https://classes.engineering.wustl.edu/2019/spring/cse247/)   
