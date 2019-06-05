@@ -5,6 +5,21 @@
 #### Required By: 
 
 ### Content:
+[Fall 2017](https://acadinfo.wustl.edu/syllabus/syllabus/201705/E/E35/326/01):
+
+Study of probability and statistics together with engineering applications. 
+- Probability and statistics: 
+    - random variables
+    - distribution functions
+    - density functions
+    - expectations, means, variances,
+    - combinatorial probability, geometric probability, conditional probability 
+    - normal random variables, joint distribution, independence, correlation, 
+    - Bayes theorem, the law of large numbers, the central limit theorem
+- Applications: 
+    - reliability, quality control, acceptance sampling, linear regression
+    - design and analysis of experiments, estimation, hypothesis testing. 
+
 
 #### Identified Missing Content
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
