@@ -68,7 +68,7 @@ Lectures, assignent, 2 midterms, 1 final exam
 
 ### Peers
 
-#### CMU: 21-241: Matrices and Linear Transformations --> course book [LA Modern Introduction](http://www.amazon.com/Linear-Algebra-Introduction-David-Poole/dp/1285463242/ref=sr_1_1?s=books&ie=UTF8&qid=1440704032&sr=1-1&keywords=poole+linear+algebra)
+#### CMU: [21_241](http://www.math.cmu.edu/~handron/21_241/schedule.html): Matrices and Linear Transformations --> course book [LA Modern Introduction](http://www.amazon.com/Linear-Algebra-Introduction-David-Poole/dp/1285463242/ref=sr_1_1?s=books&ie=UTF8&qid=1440704032&sr=1-1&keywords=poole+linear+algebra)
 
 - Content Covered
   - Systems of Linear Equations 
