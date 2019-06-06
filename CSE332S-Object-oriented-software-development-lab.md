@@ -4,14 +4,14 @@ Proficiency with a general-purpose programming language
 CSE 247 - taking concurrently is fine
 
 ## Topics Covered:
-* C++ programming language
+* C++ programming language: 
     Built-in data types, C++ STL data structures and algorithms, classes and structs, exception handling
-* Functional programming
+* Functional programming: 
     Call-stack, function overloading, recursion via the stack
-* Systems programming
+* Systems programming: 
     direct memory access via pointers, dynamic memory management
 * Debugging using an IDE
-* OOP
+* OOP: 
     designing classes to meet interface requirements of the STL, copy control, OOP principles(encapsulation, abstraction, inheritance, polymorphism), programming to an interface, object composition and request forwarding, static vs. run-time relationships between objects, delegation, intro to design patterns.
 
 ### What's missing: 
