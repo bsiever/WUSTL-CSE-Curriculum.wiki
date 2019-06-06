@@ -5,7 +5,7 @@
 #### Required By: 
 CSE 416A, CSE 417T, CSE 511A, CSE 514A, CSE 516A, CSE 518A, CSE 538T, CSE 577M
 
-### Content:
+### Content Covered
 [Fall 2017](https://acadinfo.wustl.edu/syllabus/syllabus/201705/E/E35/326/01):
 
 Study of probability and statistics together with engineering applications. 
@@ -22,9 +22,14 @@ Study of probability and statistics together with engineering applications.
     - design and analysis of experiments, estimation, hypothesis testing. 
 
 
-#### Identified Missing Content
-_I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
+### Pedagogy / Delivery
 
+
+### Learning Outcomes
+
+
+#### Identified Missing Content/Learning Outcomes
+_I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 ## Matrix/Linear Algebra (Marion)
 
@@ -32,7 +37,7 @@ _I suggest that after we identified the content, we can have a small targeted su
 
 #### Required By: cse416a, cse417t, cse468t, cse517a, cse518a, cse559a, cse543t, cse586a
 
-### Content:
+### Content Covered
 [SPRING 2019](https://wustl.app.box.com/s/a6waxt7v8r9sba6tyz4nclsrx0qo6w2m):
 - Linear Equations
 - Matrices, Matrix Operations, Inverse, Determinant, Cramer's Rule, Matrix Rank
@@ -50,6 +55,10 @@ _I suggest that after we identified the content, we can have a small targeted su
 Other semesters: 
 - [Fall 2018](https://www.math.wustl.edu/~matkerr/309/): Quadratic Forms, Singular Value Decomposition (SVD)
 
+### Pedagogy / Delivery
+Lectures, assignent, 2 midterms, 1 final exam
+
+### Learning Outcomes
 
 #### Issues/Identified Missing Content
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
@@ -64,7 +73,7 @@ _I suggest that after we identified the content, we can have a small targeted su
 
 #### Required By: CSE 417T, CSE 511A, CSE 515T(via 417T), CSE 516A, CSE 517A(via 417T), CSE 518A, CSE 519T(via 511A), CSE 543T(Calc 1 only), CSE 585T 
 
-### Content:
+### Content Covered
 #### MATH 131:
 [syllabus](https://wustl.app.box.com/s/9yd2ms1onof5k9aerv1ju03w02cmhfed)
 Learning Objectives:
@@ -93,6 +102,10 @@ Content:
 * multiple integration
 * Green's theorem
 * vector calculus
+
+### Pedagogy / Delivery
+
+### Learning Outcomes
 
 
 #### Identified Missing Content
