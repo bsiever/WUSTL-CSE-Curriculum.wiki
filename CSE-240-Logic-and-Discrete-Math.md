@@ -103,7 +103,9 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 
 # Assigned: Marion
 
-### CMU: [15-151](https://csd.cs.cmu.edu/course-profiles/15-151-Mathematical-Foundations-for-Computer-Science): Mathematical Foundations for Computer Science (10 units)
+### CMU: [15-151](https://csd.cs.cmu.edu/course-profiles/15-151-Mathematical-Foundations-for-Computer-Science): Mathematical Foundations for Computer Science 
+
+This course is very similar to CSE240. 
 
 #### Content Covered 
 - Proofs
@@ -121,10 +123,13 @@ Lectures, assignments, 3 midterms, 1 final exam
 
 ### Stanford: [CS103](http://web.stanford.edu/class/cs103/) Mathematical Foundations of Computing 
 
+_Interesting_: This course does not cover probability, but goes into other (more CS relevant!!) concepts such as finite automata, regular expressions, Turing machines and NP-Completeness.
+
 #### Content Covered 
 - proof techniques, logic, and induction
 - sets, functions, and relations 
-- introduction to formal languages; DFA's, NFA's
+- introduction to formal languages
+- Finite Automata: DFA's, NFA's
 - Regular Expressions
 - Context-Free Grammars, Turing Machines, and NP-Completeness
 
@@ -133,4 +138,3 @@ Lectures, assignments, 3 midterms, 1 final exam
 
 #### Learning Outcomes
 - students get the mathematical foundations necessary for computer science
-
