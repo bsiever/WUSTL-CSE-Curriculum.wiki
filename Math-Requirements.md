@@ -56,7 +56,7 @@ _I suggest that after we identified the content, we can have a small targeted su
 
 - Applications that showcase usefulness of mathematical concepts in CS, such as clustering, dimensionality reduction, network centrality, cosine similarity, ... 
 - ... ?
-- [ESE 318](https://wustl.box.com/s/odh4pj4y6ii88n3wbym068wonj12fw48) focuses also on Differential Equations (which is actually a prerequisite). I personally don't think it is  good course for CSE majors. 
+- [ESE 318](https://wustl.box.com/s/odh4pj4y6ii88n3wbym068wonj12fw48) focuses also on Differential Equations (MATH 217 is actually a prerequisite). I personally don't think it is a good course for CSE majors. 
 
 ## Calc Series (Jon)
 
