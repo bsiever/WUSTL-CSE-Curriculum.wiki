@@ -1,5 +1,34 @@
-## Overview
+# CSE 332S WUSTL
+## Prerequisites:
+Proficiency with a general-purpose programming language
+CSE 247 - taking concurrently is fine
 
-## Prerequisites
+## Topics Covered:
+* C++ programming language
+    Built-in data types, C++ STL data structures and algorithms, classes and structs, exception handling
+* Functional programming
+    Call-stack, function overloading, recursion via the stack
+* Systems programming
+    direct memory access via pointers, dynamic memory management
+* Debugging using an IDE
+* OOP
+    designing classes to meet interface requirements of the STL, copy control, OOP principles(encapsulation, abstraction, inheritance, polymorphism), programming to an interface, object composition and request forwarding, static vs. run-time relationships between objects, delegation, intro to design patterns.
 
-## Learning Objectives
+### What's missing: going from a problem specification -> OOP software. Design process for determining what objects are needed, how those objects interact, UML diagram of the objects, etc..
+
+### How this is likely to differ from peers: this course has other goals aside from OOP. I would expect peers focus an entire course strictly on OOP (maybe using purely OO language rather than C++)
+
+## Delivery: 
+lecture + active learning. Typically 30 minute lecture and 50 minute studio time per class.
+
+## Learning Objectives:
+1. Gain proficiency with the C++ programming language, the STL, and functional programming
+2. be able to manage heap memory of a program effectively, using direct memory allocation/deallocation or smart pointers
+3. gain awareness of memory lifetime errors and type safety issues introduced in C/C++
+4. successfully use the debugger to identify and fix bugs in code
+5. design a class using the principles of OOP
+6. successfully combine several classes together (via inheritance and object composition) to accomplish a more complex set of functionality, keeping code flexibility and extensibility in mind
+7. be able to identify, communicate about, and implement design patterns in software
+
+
+# Similar Peer Courses
