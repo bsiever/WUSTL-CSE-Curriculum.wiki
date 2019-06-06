@@ -102,8 +102,24 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
     * None stated in syllabus   
 
 # Assigned: Marion
-- Stanford
-- CMU
+
+### Stanford
+### CMU: 15-151: Mathematical Foundations for Computer Science (10 units)
+
+#### Content Covered 
+- Proofs
+- Induction
+- Functions and Sets
+- Combinatorics
+- Probability
+
+#### Pedagogy / Delivery 
+Lectures, assignments, three midterms, one final exam
+
+#### Learning Outcomes
+- Students learn to formalize arguments using mathematical proofs.
+- Ability to reason logically and clearly. Ability to prove using elementary logic.
+
 
 
 
