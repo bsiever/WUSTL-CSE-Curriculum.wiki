@@ -93,7 +93,7 @@ Diagonalization, Orthogonal Diagonalization of Symmetric Matrices
 Singular Value Decomposition, Computing the Singular Value Decomposition of a Matrix 
 
 - Learning Outcomes:
-* Master the computational techniques required to solve a variety of problems in linear algebra.
+  - Master the computational techniques required to solve a variety of problems in linear algebra.
 * Gain an understanding of the mathematical structures that help us to understand those problems.
 * Develop your ability to reason mathematically: to think precisely about mathematical problems and express yourself clearly in writing.
 
