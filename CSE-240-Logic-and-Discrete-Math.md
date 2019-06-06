@@ -103,7 +103,6 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 
 # Assigned: Marion
 
-### Stanford
 ### CMU: 15-151: Mathematical Foundations for Computer Science (10 units)
 
 #### Content Covered 
@@ -114,12 +113,24 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 - Probability
 
 #### Pedagogy / Delivery 
-Lectures, assignments, three midterms, one final exam
+Lectures, assignments, 3 midterms, 1 final exam
 
 #### Learning Outcomes
 - Students learn to formalize arguments using mathematical proofs.
 - Ability to reason logically and clearly. Ability to prove using elementary logic.
 
+### Stanford: [CS103](http://web.stanford.edu/class/cs103/) Mathematical Foundations of Computing 
 
+#### Content Covered 
+- proof techniques, logic, and induction
+- sets, functions, and relations 
+- introduction to formal languages; DFA's, NFA's
+- Regular Expressions
+- Context-Free Grammars, Turing Machines, and NP-Completeness
 
+#### Pedagogy / Delivery 
+- Lectures, 9 assignments, 2 midterms, 1 final
+
+#### Learning Outcomes
+- students get the mathematical foundations necessary for computer science
 
