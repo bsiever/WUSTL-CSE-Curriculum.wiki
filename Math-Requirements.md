@@ -10,7 +10,7 @@
    - content varies quite a bit form instructor to instructor
    - applications/context in CS is totally missing, however deemed important for CS students 
 - TODO: identify content/learning outcomes that are missing, but required by upper-level courses
-   - TODO: Marion solicit input from faculty teaching upper-level courses
+   - solicit input from faculty teaching upper-level courses --> TODO: Marion
 
 ## Probability & Statistics (Todd)
 
