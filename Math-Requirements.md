@@ -68,7 +68,35 @@ Lectures, assignent, 2 midterms, 1 final exam
 
 ### Peers
 
-#### CMU
+#### CMU: 21-241: Matrices and Linear Transformations --> course book [LA Modern Introduction](http://www.amazon.com/Linear-Algebra-Introduction-David-Poole/dp/1285463242/ref=sr_1_1?s=books&ie=UTF8&qid=1440704032&sr=1-1&keywords=poole+linear+algebra)
+
+- Content Covered
+Systems of Linear Equations 
+Matrices and Gaussian Elimination 
+Logic. What is a Proof? What is a Theorem? Techniques of proof. 
+Vector Spaces 
+Geometry of Linear Equations 
+Linear Transformations and Matrices , Matrix Operations
+Matrix Multipllication , Inverses, Finding Matrix Inverses, Determinants 
+Cofactor Expansion - Introduction, The Laplace Expansion Formula. 
+The Eigenvalue Problem, Properties of Eigenvalues and Eigenvectors
+Subspaces, Properties of Linear Independence, and Bases 
+Basis and Dimension of Row/Column Spaces, Null Spaces 
+Eigenvalues, Eigenvectors, Eigenspaces, Multiplicity 
+Orthogonal Vectors, Subspaces, Projections, Decomposition Theorem 
+Orthogonal Matrices. The Gram-Schmidt Process 
+Least Squares Approximations
+Coordinates, Change of Basis 
+Matrix of a Linear Transformation, Coordinate Representations of Linear Transformations 
+Similarity 
+Diagonalization, Orthogonal Diagonalization of Symmetric Matrices 
+Singular Value Decomposition, Computing the Singular Value Decomposition of a Matrix 
+
+- Learning Outcomes:
+* Master the computational techniques required to solve a variety of problems in linear algebra.
+* Gain an understanding of the mathematical structures that help us to understand those problems.
+* Develop your ability to reason mathematically: to think precisely about mathematical problems and express yourself clearly in writing.
+
 
 #### UIUC
 
@@ -141,3 +169,7 @@ List course(s) below and indicate if or to what extend the above courses cover t
 
 
 #### Others to be added
+
+## Identified missing math content in CSE requirements
+
+- Integration and Approximation/Numerical Methods
