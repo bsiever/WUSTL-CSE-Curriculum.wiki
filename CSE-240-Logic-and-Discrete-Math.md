@@ -105,7 +105,7 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 
 ### CMU: [15-151](https://csd.cs.cmu.edu/course-profiles/15-151-Mathematical-Foundations-for-Computer-Science): Mathematical Foundations for Computer Science 
 
-This course is very similar to CSE240. 
+This course is very similar but covers less than CSE240. No graphs, finite automata, regular expressions, Turing machines and NP-Completeness.
 
 #### Content Covered 
 - Proofs
