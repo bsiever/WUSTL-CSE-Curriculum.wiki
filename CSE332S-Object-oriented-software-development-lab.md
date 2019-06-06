@@ -14,9 +14,11 @@ CSE 247 - taking concurrently is fine
 * OOP
     designing classes to meet interface requirements of the STL, copy control, OOP principles(encapsulation, abstraction, inheritance, polymorphism), programming to an interface, object composition and request forwarding, static vs. run-time relationships between objects, delegation, intro to design patterns.
 
-### What's missing: going from a problem specification -> OOP software. Design process for determining what objects are needed, how those objects interact, UML diagram of the objects, etc..
+### What's missing: 
+going from a problem specification -> OOP software. Design process for determining what objects are needed, how those objects interact, UML diagram of the objects, etc..
 
-### How this is likely to differ from peers: this course has other goals aside from OOP. I would expect peers focus an entire course strictly on OOP (maybe using purely OO language rather than C++)
+### How this is likely to differ from peers: 
+this course has other goals aside from OOP. I would expect peers focus an entire course strictly on OOP (maybe using purely OO language rather than C++)
 
 ## Delivery: 
 lecture + active learning. Typically 30 minute lecture and 50 minute studio time per class.
