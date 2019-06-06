@@ -121,7 +121,7 @@ Lectures, assignments, 3 midterms, 1 final exam
 - Students learn to formalize arguments using mathematical proofs.
 - Ability to reason logically and clearly. Ability to prove using elementary logic.
 
-### Stanford: [CS103](http://web.stanford.edu/class/cs103/) Mathematical Foundations of Computing 
+### Stanford: [CS103](http://web.stanford.edu/class/cs103//handouts/overview.html) Mathematical Foundations of Computing 
 
 _Interesting_: This course does not cover probability, but goes into other (more CS relevant!!) concepts such as finite automata, regular expressions, Turing machines and NP-Completeness.
 
