@@ -28,7 +28,7 @@ Study of probability and statistics together with engineering applications.
 ### Learning Outcomes
 
 
-#### Identified Missing Content/Learning Outcomes
+### Identified Missing Content/Learning Outcomes
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 ## Matrix/Linear Algebra (Marion)
@@ -60,7 +60,7 @@ Lectures, assignent, 2 midterms, 1 final exam
 
 ### Learning Outcomes
 
-#### Issues/Identified Missing Content
+### Issues/Identified Missing Content
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 - Applications that showcase usefulness of mathematical concepts in CS, such as clustering, dimensionality reduction, network centrality, cosine similarity, ... 
@@ -108,7 +108,7 @@ Content:
 ### Learning Outcomes
 
 
-#### Identified Missing Content
+### Identified Missing Content
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 
