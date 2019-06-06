@@ -15,6 +15,14 @@ https://cse.wustl.edu/undergraduate/programs/Pages/bs-in-computer-science.aspx
 
 ## Math Requirements
 
+The math requirements in current CSE majors are: 
+- Calc Series: Math 131, Math 132, Math 233
+- Matrix Algebra: Math 309 or ESE 318
+- Prob/Stats: ESE 326 or Math 3200 or QBA 120 & QBA 121 or Psych 300
+
+More details [here](https://github.com/bsiever/WUSTL-CSE-Curriculum/wiki/Math-Requirements).
+
+
 # Pre-Req Dependencies in Core 
 
 ![Pre-Req Graph](https://raw.githubusercontent.com/bsiever/WUSTL-CSE-Curriculum/master/ReviewSP19/PrereqGraph/CorePreReqGraph.png?token=AAK3BBR7VKAJRUOHKDB3XS24575JG)
