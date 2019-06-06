@@ -103,7 +103,7 @@ Here is a [link](https://research.engineering.wustl.edu/~todd/cse240/calendar.ht
 
 # Assigned: Marion
 
-### CMU: 15-151: Mathematical Foundations for Computer Science (10 units)
+### CMU: [15-151](https://csd.cs.cmu.edu/course-profiles/15-151-Mathematical-Foundations-for-Computer-Science): Mathematical Foundations for Computer Science (10 units)
 
 #### Content Covered 
 - Proofs
