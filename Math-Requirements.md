@@ -71,7 +71,7 @@ _I suggest that after we identified the content, we can have a small targeted su
 
 #### WashU Courses: MATH 131(Calc 1), MATH 132(Calc 2), MATH 233(Calc 3) (others: ?)
 
-#### Required By: CSE 417T, CSE 511A, CSE 515T(via 417T), CSE 516A, CSE 517A(via 417T), CSE 518A, CSE 519T(via 511A), CSE 543T(Calc 1 only), CSE 585T 
+#### Required By: CSE 217A, CSE 417T, CSE 511A, CSE 515T(via 417T), CSE 516A, CSE 517A(via 417T), CSE 518A, CSE 519T(via 511A), CSE 543T(Calc 1 only), CSE 585T 
 
 ### Content Covered
 #### MATH 131:
