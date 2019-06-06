@@ -34,3 +34,9 @@ lecture + active learning. Typically 30 minute lecture and 50 minute studio time
 
 
 # Similar Peer Courses
+None of the core courses at the peer institutions we looked at match this course fully. Many peer institution courses cover introductory functional programming, memory management, copy control, etc in a single course but go on to cover data structure implementations and complexity afterwards or more detailed systems programming rather than focus on OOP. Examples are: CS 225 at UIUC(moves on to data structures), CS107 at Stanford covers additional systems concepts(many that are covered in 132 I believe), CS 24000 at Purdue focuses on systems concepts
+
+CS 251 at Vanderbilt [course page](http://www.dre.vanderbilt.edu/~schmidt/cs251/) is an example of a course that explores OOP software design in much more detail than CSE332. 
+
+
+
