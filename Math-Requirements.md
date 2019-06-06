@@ -1,13 +1,16 @@
 ## Outcomes: 
 
 - Calc Series: fine
-- Prob/Stats: ESE 326 seems fine (Math 3200 still to check --> TODO: Todd)
+- Prob/Stats: ESE 326 seems fine 
+   - Math 3200 still to check --> TODO: Todd
+   - What do peers do --> TODO: Jon
 - Matrix Algebra: 
    - ESE 318 does not seem to be a good fit for CS students
    - room for improvement in terms of content covered
    - content varies quite a bit form instructor to instructor
    - applications/context in CS is totally missing, however deemed important for CS students 
 - TODO: identify content/learning outcomes that are missing, but required by upper-level courses
+   - TODO: Marion solicit input from faculty teaching upper-level courses
 
 ## Probability & Statistics (Todd)
 
