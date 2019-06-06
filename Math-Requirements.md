@@ -1,3 +1,14 @@
+## Outcomes: 
+
+- Calc Series: fine
+- Prob/Stats: ESE 326 seems fine (Math 3200 still to check --> TODO: Todd)
+- Matrix Algebra: 
+   - ESE 318 does not seem to be a good fit for CS students
+   - room for improvement in terms of content covered
+   - content varies quite a bit form instructor to instructor
+   - applications/context in CS is totally missing, however deemed important for CS students 
+- TODO: identify content/learning outcomes that are missing, but required by upper-level courses
+
 ## Probability & Statistics (Todd)
 
 ### WashU Courses: ESE 326 (others: Math 3200 --> TODO: check content/learning outcomes)
