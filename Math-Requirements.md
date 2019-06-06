@@ -51,11 +51,12 @@ Other semesters:
 - [Fall 2018](https://www.math.wustl.edu/~matkerr/309/): Quadratic Forms, Singular Value Decomposition (SVD)
 
 
-#### Identified Missing Content
+#### Issues/Identified Missing Content
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 - Applications that showcase usefulness of mathematical concepts in CS, such as clustering, dimensionality reduction, network centrality, cosine similarity, ... 
 - ... ?
+- ESE 318 focuses also on Differential Equations (which is actually a prerequisite). I personally don't think it is  good course for CSE majors. 
 
 ## Calc Series (Jon)
 
