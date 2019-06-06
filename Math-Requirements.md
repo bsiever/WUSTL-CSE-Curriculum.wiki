@@ -116,6 +116,8 @@ Lectures, assignent, 2 midterms, 1 final exam
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 - Applications that showcase usefulness of mathematical concepts in CS, such as clustering, dimensionality reduction, network centrality, cosine similarity, ... 
+- Matrix equations, Matrix derivatives
+- Proficiency in handling partial derivatives, transforming sum representation into matrix equation and vice versa
 - ... ?
 - [ESE 318](https://wustl.box.com/s/odh4pj4y6ii88n3wbym068wonj12fw48) focuses also on Differential Equations (MATH 217 is actually a prerequisite). I personally don't think it is a good course for CSE majors. 
 
