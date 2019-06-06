@@ -123,7 +123,7 @@ Lectures, assignments, 3 midterms, 1 final exam
 
 ### Stanford: [CS103](http://web.stanford.edu/class/cs103//handouts/overview.html) Mathematical Foundations of Computing 
 
-_Interesting_: This course does not cover probability, but goes into other (more CS relevant!!) concepts such as finite automata, regular expressions, Turing machines and NP-Completeness.
+_Interesting_: This course does not cover probability, but goes into other concepts such as finite automata, regular expressions, Turing machines and NP-Completeness.
 
 #### Content Covered 
 - proof techniques, logic, and induction
