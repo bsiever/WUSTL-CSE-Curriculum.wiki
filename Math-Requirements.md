@@ -172,10 +172,12 @@ List course(s) below and indicate if or to what extend the above courses cover t
 #### CSE347
 The math requirements for 347 are not really covered well in the above listed content. In particular, we generally need students to be comfortable with discrete probability, combinatorics, how to write proofs and some number theory.
 
-Discrete probability topics used: Indicator random variables, linearity of expectation, union bound, markov's inequality, Chebyshev and Chernoff bounds.
-Combinatorics: Relatively simple counting arguments and upper and lower bounds on binomials.
-How to write proofs: This is the most important aspect of 347 and the one the students are least prepared in. Mostly they need to know structural induction, contradiction, how to set up arguments, some reductions from one problem to another.
-Number theory: Relatively simple modular algebra, some idea on how to manipulate mods and also how to do simple number theory proofs.
+* Discrete probability topics used: Indicator random variables, linearity of expectation, union bound, markov's inequality, Chebyshev and Chernoff bounds.
+* Combinatorics: Relatively simple counting arguments and upper and lower bounds on binomials.
+* How to write proofs: This is the most important aspect of 347 and the one the students are least prepared in. Mostly they need to know structural induction, contradiction, how to set up arguments, some reductions from one problem to another.
+* Number theory: Relatively simple modular algebra, some idea on how to manipulate mods and also how to do simple number theory proofs.
+
+Some of this stuff is meant to be covered by 240, but the students are not really prepared for it when they come to 347.  In particular, they find it hard to set up random variables and manipulate probabilities and expectations.  Writing and understanding proofs is the biggest challenge. 
 
 #### CSE417T
 
