@@ -57,7 +57,7 @@ Study of probability and statistics together with engineering applications.
 Lecture three times a week for 50 minutes
 
 ### Comparison of ESE 326 and MATH 3200:
-   - The course content is fairly similar.  ESE 326 feels like a better fit for the CS students with a bit more focus on the applications of probability and statistics.  Students in ESE 326, however, are not exposed to statistical software such as SAS and the programming language R.
+   - The course content is fairly similar.  ESE 326 might be a better fit for the CS students with a bit more focus on the applications of probability and statistics.  Students in ESE 326, however, are not exposed to statistical software such as SAS and the programming language R.
 
 
 ### Peers (TODO: Jon)
