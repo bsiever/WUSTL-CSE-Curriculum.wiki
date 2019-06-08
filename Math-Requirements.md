@@ -41,6 +41,25 @@ Study of probability and statistics together with engineering applications.
 
 #### Learning Outcomes
 
+
+### Math 3200 - Elementary to Intermediate Statistics and Data Analysis [Spring 2019](https://www.math.wustl.edu/~nasyring/teaching.html) 
+
+#### Content Covered
+ - An introduction to probability and statistics
+     - Discrete and continuous random variables
+     - Mean and variance
+     - Hypothesis testing and confidence limits, 
+     - Student's-t distribution, Bayesian inference, 
+     - linear regression, single factor analysis of variance, nonparametric methods.
+ - Statistical software is also introduced (SAS and R) 
+
+#### Pedagogy / Delivery
+Lecture three times a week for 50 minutes
+
+### Comparison of ESE 326 and MATH 3200:
+   - The course content is fairly similar.  ESE 326 feels like a better fit for the CS students with a bit more focus on the applications of probability and statistics.  Students in ESE 326, however, are not exposed to statistical software such as SAS and the programming language R.
+
+
 ### Peers (TODO: Jon)
 
 #### Peer 1
