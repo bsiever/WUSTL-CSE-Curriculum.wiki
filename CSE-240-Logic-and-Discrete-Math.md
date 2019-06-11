@@ -1,6 +1,6 @@
-# Outcomes of the subcommittee meeting
+## Outcomes of the subcommittee meeting
 
-## Proposed Learning Outcomes
+### Proposed Learning Outcomes
 - Determine the truth of statements using predicate logic and accurately apply formal definitions (esp. vacuous truth cases,) 
 - Write literate proofs using straightforward application of standard outlines (direct, contrapositive, contradiction, upper/lower bounds).
 - Write inductive proofs, including structural induction (trees, lists,)
@@ -8,7 +8,7 @@
 - Derive big-O running time for simple pseudocode examples, especially recursive examples. Includes finding closed-forms for recursively-defined formulas using unrolling and recursion trees  
 - Classify examples the complexity of very simple examples in terms of countable versus uncountable, polynomial versus exponential
 
-## Topics Covered in CSE 240
+### Topics Covered in CSE 240
 - logic and proofs
 - number theory
 - sets and collections of sets
@@ -23,7 +23,7 @@
 - conditional probabilities and Bayes theorem
 
 
-## Comments on CSE 240
+### Comments on CSE 240
 - The subcommittee felt the content covered is appropriate when compared to our peer institutions. Some questions were raised about incorporating additional active learning exercises (improving upon what currently exists).  Also, focusing the proofs discussion on CS-specific topics such as teaching induction using pseudocode with trees or loops as an additional example.
 - The subcommittee also felt that CSE 240 should be a prereq for CSE 247. This will ensure students entering CSE 247 have been exposed to the basics of structuring a proof. 
 
