@@ -1,6 +1,7 @@
 # CSE 332S WUSTL
 ## Prerequisites:
 Proficiency with a general-purpose programming language
+
 CSE 247 - taking concurrently is fine
 
 ## Topics Covered:
@@ -24,13 +25,13 @@ this course has other goals aside from OOP. I would expect peers focus an entire
 lecture + active learning. Typically 30 minute lecture and 50 minute studio time per class.
 
 ## Learning Objectives:
-1. Gain proficiency with the C++ programming language, the STL, and functional programming
-2. be able to manage heap memory of a program effectively, using direct memory allocation/deallocation or smart pointers
-3. gain awareness of memory lifetime errors and type safety issues introduced in C/C++
-4. successfully use the debugger to identify and fix bugs in code
-5. design a class using the principles of OOP
-6. successfully combine several classes together (via inheritance and object composition) to accomplish a more complex set of functionality, keeping code flexibility and extensibility in mind
-7. be able to identify, communicate about, and implement design patterns in software
+1. Gain proficiency with the C++ programming language, the STL, and functional programming. A student should be able to implement a functional program using C++.
+2. Be able to manage heap memory of a program effectively, using direct memory allocation/deallocation or smart pointers
+3. Gain awareness of memory lifetime errors and type safety issues introduced in C/C++ and be able to develop code without memory bugs.
+4. Successfully use the debugger to identify and fix bugs in code
+5. Design a class using the principles of OOP
+6. Successfully combine several classes together (via inheritance and object composition) to accomplish a more complex set of functionality, keeping code flexibility and extensibility in mind
+7. Be able to identify, communicate about, and implement design patterns in software
 
 
 # Similar Peer Courses
