@@ -6,7 +6,7 @@
 - Write inductive proofs, including structural induction (trees, lists,)
 - State and apply basic definitions, facts, and notation for commonly used discrete math constructs
 - Derive big-O running time for simple pseudocode examples, especially recursive examples. Includes finding closed-forms for recursively-defined formulas using unrolling and recursion trees  
-- Classify examples the complexity of very simple examples in terms of countable versus uncountable, polynomial versus exponential
+- Classify the complexity of simple algorithms in terms of polynomial versus exponential
 
 ### Topics Covered in CSE 240
 - logic and proofs
