@@ -1,7 +1,7 @@
 ## Outcomes of the subcommittee meeting
 
 ### Proposed Learning Outcomes
-- Determine the truth of statements using predicate logic and accurately apply formal definitions (esp. vacuous truth cases,) 
+- Determine the truth of statements using predicate logic and accurately apply formal definitions (esp. vacuous truth cases) 
 - Write literate proofs using straightforward application of standard outlines (direct, contrapositive, contradiction, upper/lower bounds).
 - Write inductive proofs, including structural induction (trees, lists,)
 - State and apply basic definitions, facts, and notation for commonly used discrete math constructs
