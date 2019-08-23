@@ -63,9 +63,21 @@ Lecture three times a week for 50 minutes
 ### Peers (TODO: Jon)
 
 #### Peer 1
+Stanford: 
+http://web.stanford.edu/class/cs109/
+
+Topics: combinatorics, random variables, mean and variance, independence, probability distributions, Bayes' theorem, central limit theorem, law of large numbers, hypothesis testing. 
+
+Why have a CS specific prob/stats course: 1/3 of class devoted to applying these concepts in ways relevant to CS: hashing, data analysis, inference, and machine learning
 
 #### Peer 2
+CMU - Probability and computing
+http://www.cs.cmu.edu/~harchol/PnC/class.html
+Part I : Probability on events. Everything about discrete random variables and continuous random variables, higher moments, conditioning, Bayes, Laplace transforms, z-transforms, tails, dominance. Simulation of random variables. Heavy-tailed distributions.
 
+Part II : Concentration inequalities: Markov, Chebyshev, Chernoff Bounds. Introduction to randomized algorithms (both Las Vegas and Monte Carlo). Includes randomized algorithms for: sorting, min-cuts, balls-and-bins, matrix-multiplication checking, primality testing, hashing, tournament ranking, and more.
+
+Part III : Discrete-time Markov Chains (with ergodicity proofs) and Continuous-time Markov chains. Poisson process. Tons of computer systems applications. Elementary queueing theory with applications to modeling web server farms, routers, networking protocols, and capacity provisioning for data centers.
 
 ### Identified Missing Content/Learning Outcomes
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
