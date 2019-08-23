@@ -1,1 +1,2 @@
-[[May 29th]]: 2nd meeting;  Review Peers
+[[2019 05 29]] (May 29, 2019): 2nd meeting;  Review Peers
+[[2019 08 23]] (Aug 23, 2019): New members, post-summer catch-up, select regular meeting time
