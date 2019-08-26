@@ -27,7 +27,7 @@
 - The subcommittee felt the content covered is appropriate when compared to our peer institutions. Some questions were raised about incorporating additional active learning exercises (improving upon what currently exists).  Also, focusing the proofs discussion on CS-specific topics such as teaching induction using pseudocode with trees or loops as an additional example.
 - The subcommittee also felt that CSE 240 should be a prereq for CSE 247. This will ensure students entering CSE 247 have been exposed to the basics of structuring a proof. 
 
-#### Math Requirements for CSE 347 (Kunal)
+### Math Requirements for CSE 347 (Kunal)
 The math requirements for 347 are not really covered well in the above listed content. In particular, we generally need students to be comfortable with discrete probability, combinatorics, how to write proofs and some number theory.
 
 Discrete probability topics used: Indicator random variables, linearity of expectation, union bound, markov's inequality, Chebyshev and Chernoff bounds.
