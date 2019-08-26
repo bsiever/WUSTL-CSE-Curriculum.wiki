@@ -27,7 +27,14 @@
 - The subcommittee felt the content covered is appropriate when compared to our peer institutions. Some questions were raised about incorporating additional active learning exercises (improving upon what currently exists).  Also, focusing the proofs discussion on CS-specific topics such as teaching induction using pseudocode with trees or loops as an additional example.
 - The subcommittee also felt that CSE 240 should be a prereq for CSE 247. This will ensure students entering CSE 247 have been exposed to the basics of structuring a proof. 
 
+I add these comments left by Kunal here: 
+The math requirements for 347 are not really covered well in the above listed content. In particular, we generally need students to be comfortable with discrete probability, combinatorics, how to write proofs and some number theory.
 
+Discrete probability topics used: Indicator random variables, linearity of expectation, union bound, markov's inequality, Chebyshev and Chernoff bounds.
+Combinatorics: Relatively simple counting arguments and upper and lower bounds on binomials.
+How to write proofs: This is the most important aspect of 347 and the one the students are least prepared in. Mostly they need to know structural induction, contradiction, how to set up arguments, some reductions from one problem to another.
+Number theory: Relatively simple modular algebra, some idea on how to manipulate mods and also how to do simple number theory proofs.
+Some of this stuff is meant to be covered by 240, but the students are not really prepared for it when they come to 347. In particular, they find it hard to set up random variables and manipulate probabilities and expectations. Writing and understanding proofs is the biggest challenge.
 ###
 
 ***
