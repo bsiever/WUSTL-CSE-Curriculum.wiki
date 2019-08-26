@@ -12,6 +12,7 @@
    - *applications/context in CS is totally missing, however deemed important for CS students* 
 - TODO: identify content/learning outcomes that are missing, but required by upper-level courses
    - solicit input from faculty teaching upper-level courses --> TODO: Marion
+   - [Google form](https://forms.gle/tEATHzCuTo7W85Fx5)
 
 ## Probability & Statistics (Todd)
 
