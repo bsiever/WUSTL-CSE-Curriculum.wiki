@@ -9,7 +9,7 @@
        - does not seem to be a good fit for CS students: TODO remove 
    - room for improvement in terms of content covered
    - content varies form instructor to instructor
-   - *applications/context in CS is totally missing, however deemed important for CS students* 
+   - **applications/context in CS is totally missing, however deemed important for CS students** 
 - TODO: identify content/learning outcomes that are missing, but required by upper-level courses
    - solicit input from faculty teaching upper-level courses --> TODO: Marion
    - [Google form](https://forms.gle/tEATHzCuTo7W85Fx5)
