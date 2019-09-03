@@ -16,6 +16,49 @@
 
 ## Probability & Statistics (Todd)
 
+### Potential Learning Outcomes
+- Apply key concepts of probability, including discrete and continuous random variables, probability distributions, conditioning, independence, expectations, and moments.
+- Define and explain the different statistical distributions (e.g., normal, log-normal, Poisson, Weibull) and the typical phenomena that each distribution often describes.
+- Apply the basic rules and theorems in probability including Bayes’s theorem and the Central Limit Theorem (CLT).
+- Define and demonstrate the concepts of estimation and properties of estimators.
+- Apply the concepts of interval estimation and confidence intervals.
+- Apply the concepts of hypothesis testing and p-value.
+- Apply the method of least squares to estimate the parameters in a regression model.
+
+
+#### Other Potential Learning Outcomes
+ - Basic probability axioms and rules and the moments of discrete and continuous random variables as well as be familiar with common named discrete and continuous random variables.
+- How to derive the probability density function of transformations of random variables and use these techniques to generate data from various distributions.
+- How to calculate probabilities, and derive the marginal and conditional distributions of bivariate random variables.
+- Discrete time Markov chains and methods of finding the equilibrium probability distributions.
+- How to calculate probabilities of absorption and expected hitting times for discrete time Markov chains 
+with absorbing states.
+- How to translate real-world problems into probability models.
+
+
+### Topics Covered
+Probability, Permutations & Combinations
+General Rules, Conditional Prob., Independence 
+Bayes Theorem
+Discrete Random Variables, Probability Densities, CDF
+Probability Density Functions, Cumulative Density Functions, Mean, Variance,
+Standard Deviation
+Geometric Distribution, Moment generating functions
+Binomial, Negative Binomial Distributions 
+Continuous Densities, Mean, Variance, Std. Dev, Moment Generating Functions
+Gamma, Exponential and Normal distributions
+Chebyshev's Inequality, Normal Approximations, Weibull distribution
+Expectation, Covariance, Correlation
+Conditional Densities, Regression Curves, Transformation of Variables 
+Point Estimation
+Central Limit Theorem
+Confidence Intervals
+Estimating and Testing Hypothesis on a Proportion
+Regression and Least-Squares Estimators
+Properties of Estimators
+Confidence Interval Estimation and Hypothesis Testing
+
+
 ### WashU Courses: ESE 326 (others: Math 3200 --> TODO: check content/learning outcomes)
 
 #### Required By: 
