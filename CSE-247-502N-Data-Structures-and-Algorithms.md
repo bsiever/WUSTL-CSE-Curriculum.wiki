@@ -12,6 +12,9 @@ This page is a place to collect info to guide our discussion of 247's curriculum
 * Algorithms:
 * Soft skills: debugging proficiency
 
+## Other suggestions / recommendations
+1. Bring back 240 as a listed prereq.
+
 # Peer-institution courses
 
 Please fill in the following info for each of the institutions listed:
