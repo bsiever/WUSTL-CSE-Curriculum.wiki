@@ -12,9 +12,27 @@ This page is a place to collect info to guide our discussion of 347's curriculum
 ## Proposed learning objectives
 * Analysis: 
 * Algorithms:
+1. Identifying problems in each category covered by the course; being able to categorize new problems as likely to be solvable by each category of techniques (greedy, DP, etc.)
+2. Be able to design algorithms in each category to solve a variety of problems encountered in practice.
 * Soft skills: 
+1. Being able to convince other computer scientists of the correctness of one's arguments.
+2. Articulating formal arguments and moving from intuitions to proofs.
+
+Definitely keep: DP, greedy, NP completeness and reductions, divide-and-conquer, flow, linearity of expectation (e.g. quicksort)
+Maybe keep: amortized analysis, randomized algs, online algs, approximation algs
 
 ## Other suggestions/recommendations
+
+## Scratch work from discussion:
+1. Testing methodology: how hard to make tests?  Length?  Target student scores?
+-- our idea: student scores on exams shouldn't all be too low, nor too high
+-- exams should be hard enough to test whether learning objectives are being met, but not impossible
+2. Exam time
+-- we wouldn't mind unlimited-time exams if AI issues could be addressed
+3. Course title
+-- should it be "Design and Analysis of Algorithms"?
+4. Course logistics
+-- need to make sure we give students guaranteed support: TAs, prompt grading, etc.
 
 # Peer-institution courses
 
