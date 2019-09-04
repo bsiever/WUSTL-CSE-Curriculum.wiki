@@ -27,10 +27,11 @@ Rice has many more required courses than we do, and their major program requires
 This seems to be a combo of our 247 and 347; looks like a lot to cover in one semester.
 
 ## Purdue (Steve)
-* *Course title / [link to website]()*   
-* *Topics covered*: 
-* *Pedagogy/delivery*: 
+* *CSE 31800: Intro to the Analysis of Algorithms / [course description](https://selfservice.mypurdue.purdue.edu/prod/bzwsrch.p_catalog_detail?subject=CS&term=CURRENT&cnbr=38100&_ga=2.9694269.924336880.1567606881-1188139002.1567606881)*   
+* *Topics covered*: sorting, searching, pattern-matching, graph probs, intro to NP.
+* *Pedagogy/delivery*: 3.0 hrs
 * *Learning objectives*: 
+Not required (only 247-equivalent is required); required for Algorithms "track" only.  
 
 ## UIUC (Jeremy)   
 * *Course title / [link to website]()*   
