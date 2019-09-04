@@ -5,10 +5,9 @@
  
 ## 2. Topics Covered
 
-## 3. WashU Courses: MATH 131(Calc 1), MATH 132(Calc 2), MATH 233(Calc 3) (others: ?)
+## 3. WashU Courses
 
-### Content Covered
-#### MATH 131:
+### 3.1 MATH 131:
 [syllabus](https://wustl.app.box.com/s/9yd2ms1onof5k9aerv1ju03w02cmhfed)
 Learning Objectives:
 * Use limits to describe and analyze the behavior of functions.
@@ -19,7 +18,7 @@ Learning Objectives:
 * Define the definite and indefinite integral, and describe how they relate to each other.
 * Compute definite and indefinite integrals of reasonably simple functions.
 
-#### MATH 132:
+### 3.2 MATH 132:
 [syllabus](https://www.math.wustl.edu/~silas/courses/132_s19/math132syllabus_s19.html)
 Learning Objectives:
 * Use integrals to compute lengths, areas, and volumes
@@ -29,7 +28,7 @@ Learning Objectives:
 * Apply a variety of tests to determine if a series converges, and identify the best test to use
 * Calculate and use Taylor series for functions
 
-#### MATH 233:
+### 3.3 MATH 233:
 [syllabus](https://docs.google.com/document/d/1hHIn0fUJ4mFT3nTWVgqhy2maHUGIa2JSCh0t2fbKpUc/edit)
 Content:
 * Partial derivatives 
