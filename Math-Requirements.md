@@ -33,7 +33,7 @@ The math requirements for 347 are not really covered well in the above listed co
 * How to write proofs: This is the most important aspect of 347 and the one the students are least prepared in. Mostly they need to know structural induction, contradiction, how to set up arguments, some reductions from one problem to another.
 * Number theory: Relatively simple modular algebra, some idea on how to manipulate mods and also how to do simple number theory proofs.
 
-Some of this stuff is meant to be covered by 240, but the students are not really prepared for it when they come to 347.  In particular, they find it hard to set up random variables and manipulate probabilities and expectations.  Writing and understanding proofs is the biggest challenge. 
+Some of this stuff is meant to be covered by **240**, but the students are not really prepared for it when they come to 347.  In particular, they find it hard to set up random variables and manipulate probabilities and expectations.  Writing and understanding proofs is the biggest challenge. 
 
 #### Jeremy
 calc: ability to take a derivative to analytically minimize a function.
