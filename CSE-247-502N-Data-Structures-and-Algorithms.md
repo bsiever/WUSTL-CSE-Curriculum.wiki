@@ -6,6 +6,12 @@ This page is a place to collect info to guide our discussion of 247's curriculum
 * *Pedagogy/delivery*: weekly: one 1.5 hr lecture, one 1.5 hr studio   
 * *Learning objectives*: per-module learning objectives currently on each module's page (no global list yet)   
 
+## Proposed learning objectives:
+* Analysis: 
+* Data structures:
+* Algorithms:
+* Soft skills: debugging proficiency
+
 # Peer-institution courses
 
 Please fill in the following info for each of the institutions listed:
@@ -23,10 +29,11 @@ Rice has many more required courses than we do, and their major program requires
 * *Learning objectives*: None specified.  Looks very similar to our 247.
 
 ## Purdue (Steve)
-* *Course title / [link to website]()*   
-* *Topics covered*: 
-* *Pedagogy/delivery*: 
+* *CS 25100: Data Structures and Algorithms / [course description](https://selfservice.mypurdue.purdue.edu/prod/bzwsrch.p_catalog_detail?subject=CS&term=CURRENT&cnbr=25100&_ga=2.72740379.924336880.1567606881-1188139002.1567606881)*   
+* *Topics covered*: running-time analysis, 1D data structs, trees, heaps, sorting, BSTs, hash tables, graphs.
+* *Pedagogy/delivery*: 3.0 credits
 * *Learning objectives*: 
+Looks very similar to 247.
 
 ## UIUC (Jeremy)   
 * *Course title / [link to website]()*   
