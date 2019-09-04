@@ -46,6 +46,10 @@ Orthogonality:
 - apply the Gram-Schmidt process to compute an orthogonal basis
 - understand the relation of Gram-Schmidt to QR factorization and acknowledge it's usefulness to numerically compute eigenvalues (OR algorithm)  
 
+Other: 
+- possible/optional: understand that matrices can be ill-conditioned and what that means for solving linear systems and other numerical operations 
+- understand that least-squares approximation is application of linear algebra
+- understand the singular value decomposition and its applications
 
 From faculty survey: 
 - ability to recognize when a linear transformation can be represented by a spectral decomposition and to write a formula for the decomposition
