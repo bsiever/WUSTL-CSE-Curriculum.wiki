@@ -107,7 +107,7 @@ Lecture three times a week for 50 minutes
    - The course content is fairly similar.  ESE 326 might be a better fit for the CS students with a bit more focus on the applications of probability and statistics.  Students in ESE 326, however, are not exposed to statistical software such as SAS and the programming language R.
 
 
-### 4 Peers (TODO: Jon)
+### 4. Peers 
 
 #### 4.1 Peer 1
 Stanford: 
