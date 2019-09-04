@@ -9,10 +9,12 @@ This page is a place to collect info to guide our discussion of 347's curriculum
    * articulate what it means for a problem to be intractable, to recognize intractability in some cases, and to propose approaches to make progress on intractable problems
    * be an "informed user" of algorithms     
 
-## Proposed learning objectives:
+## Proposed learning objectives
 * Analysis: 
 * Algorithms:
 * Soft skills: 
+
+## Other suggestions/recommendations
 
 # Peer-institution courses
 
