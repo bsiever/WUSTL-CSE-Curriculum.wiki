@@ -13,7 +13,11 @@ This page is a place to collect info to guide our discussion of 247's curriculum
 * Soft skills: debugging proficiency
 
 ## Other suggestions / recommendations
-1. Bring back 240 as a listed prereq.
+1. List prereq skills more specifically?  --proof by induction etc.
+2. HW0 for prereq skills?
+
+## Scratch discussion
+1. Give students less skeleton code? --might help debugging
 
 # Peer-institution courses
 
