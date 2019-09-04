@@ -133,7 +133,16 @@ _I suggest that after we identified the content, we can have a small targeted su
 
 #### Required By: cse416a, cse417t, cse468t, cse517a, cse518a, cse559a, cse543t, cse586a
 
-### 1. Potential Learning Outcomes
+### 1. Potential Learning Outcomes (Q: is that what existing courses deliver or what we want?)
+ 
+Students will have a good understanding of:
+- Linear systems, row-reduction, and matrix equations
+- Linear transformations, invertibility, rank+nullity
+- Determinants
+- Vector spaces, basis and dimension
+- Eigenvectors and eigenvalues, diagonalization
+- Inner products, orthogonality, Gram-Schmidt
+- The spectral theorem and quadratic forms
 
 ### 2. Topics Covered
 
