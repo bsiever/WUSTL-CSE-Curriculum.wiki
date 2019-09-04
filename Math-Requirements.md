@@ -126,7 +126,7 @@ Part II : Concentration inequalities: Markov, Chebyshev, Chernoff Bounds. Introd
 
 Part III : Discrete-time Markov Chains (with ergodicity proofs) and Continuous-time Markov chains. Poisson process. Tons of computer systems applications. Elementary queueing theory with applications to modeling web server farms, routers, networking protocols, and capacity provisioning for data centers.
 
-### Identified Missing Content/Learning Outcomes
+### 5. Identified Missing Content/Learning Outcomes (TODO)
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
 
 ## Matrix/Linear Algebra (Marion)
@@ -164,7 +164,7 @@ Lectures, assignent, 2 midterms, 1 final exam
 
 ##### Learning Outcomes
 
-### 4 Peers
+### 4. Peers
 
 #### 4.1 CMU: [21_241](http://www.math.cmu.edu/~handron/21_241/schedule.html): Matrices and Linear Transformations --> course book [LA Modern Introduction](http://www.amazon.com/Linear-Algebra-Introduction-David-Poole/dp/1285463242/ref=sr_1_1?s=books&ie=UTF8&qid=1440704032&sr=1-1&keywords=poole+linear+algebra)
 
