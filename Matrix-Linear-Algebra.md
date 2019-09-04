@@ -3,6 +3,7 @@
 
 ## 1. Potential Learning Outcomes (Q: is that what existing courses deliver or what we want?)
  
+### From [here](https://www.math.wustl.edu/~matkerr/309/)
 Students will have a good understanding of:
 - Linear systems, row-reduction, and matrix equations
 - Linear transformations, invertibility, rank+nullity
@@ -11,6 +12,25 @@ Students will have a good understanding of:
 - Eigenvectors and eigenvalues, diagonalization
 - Inner products, orthogonality, Gram-Schmidt
 - The spectral theorem and quadratic forms
+
+### My take on it (Marion):
+- understand vectors from algebraic and geometric point of view
+- be able to perform vector operations such as addition, scalar multiplication, dot products, (possibly/optional: cross and outer products)
+- understand vector projection
+- be able to solve (small) systems of linear equations using Gaussian elimination (possibly Gauss/Jordan elimination) by hand
+- know how at least one iterative method (Jacobi iteration, Gauss-Seidel method) works that can be used to solve (medium to large) linear systems computationally
+- be aware of numerical issues when solving (medium to large) linear systems computationally 
+- understand spanning sets and linear independence
+- me able to compute matrix operations (addition, element-wise multiplication, matrix multiplication) on small matrices
+- be able to compute determinants of small matrices
+- 
+
+From faculty survey: 
+- ability to recognize when a linear transformation can be represented by a spectral decomposition and to write a formula for the decomposition
+- be comfortable to think in finite (n-)dimensional inner-product spaces
+- be comfortable with handling matrices, including manipulating matrix equations and taking derivates wrt vectors (--> I am doubtful that this is currently delivered in Math 309)
+
+
 
 ## 2. Topics Covered
 
