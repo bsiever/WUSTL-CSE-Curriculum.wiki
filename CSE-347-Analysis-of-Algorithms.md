@@ -13,29 +13,11 @@ This page is a place to collect info to guide our discussion of 347's curriculum
 
 Please fill in the following info for each of the institutions listed:
 
-## Vanderbilt (Ron)   
-* *Course title / [link to website]()*   
-* *Topics covered*: 
-* *Pedagogy/delivery*: 
-* *Learning objectives*: 
+## Stanford (Ron)   
+They require only one algorithms course and it looks more like our 247 than our 347.  Their Design and Analysis of Algorithms course is an elective, available on their theory and other tracks.  They cover NP completeness in a required, earlier course on mathematical foundations of CS, which looks like our 240 + finite state automata and turing machines.  They are on the quarter system so I'm not sure how they cover so much in a quarter. 
 
-## UIUC (Ron)
-* *Course title / [link to website]()*   
-* *Topics covered*: 
-* *Pedagogy/delivery*: 
-* *Learning objectives*: 
-
-## CMU (Ron)
-* *Course title / [link to website]()*   
-* *Topics covered*: 
-* *Pedagogy/delivery*: 
-* *Learning objectives*: 
-
-## Stanford (Steve)
-* *Course title / [link to website]()*   
-* *Topics covered*: 
-* *Pedagogy/delivery*: 
-* *Learning objectives*: 
+## Rice (Ron)
+Rice has many more required courses than we do, and their major program requires 16 (to our 14) courses in computer science.  For algorithms, they require Algorithmic Thinking, which combines some of our 240 and 247 material. They require also Reasoning about Algorithms, which is a slower and easier version of our 347.
 
 ## Harvey Mudd (Steve)
 * *Course title / [link to website]()*   
@@ -49,13 +31,13 @@ Please fill in the following info for each of the institutions listed:
 * *Pedagogy/delivery*: 
 * *Learning objectives*: 
 
-## MIT (Kunal)   
+## UIUC (Jeremy)   
 * *Course title / [link to website]()*   
 * *Topics covered*: 
 * *Pedagogy/delivery*: 
 * *Learning objectives*: 
 
-## Cal Tech (Kunal)
+## MIT (Jeremy)
 * *Course title / [link to website]()*   
 * *Topics covered*: 
 * *Pedagogy/delivery*: 
