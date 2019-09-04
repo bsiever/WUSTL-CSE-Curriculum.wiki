@@ -3,7 +3,7 @@
 
 ## 1. Potential Learning Outcomes (Q: is that what existing courses deliver or what we want?)
  
-### From [here](https://www.math.wustl.edu/~matkerr/309/)
+### From [here](https://www.math.wustl.edu/~matkerr/309/):
 Students will have a good understanding of:
 - Linear systems, row-reduction, and matrix equations
 - Linear transformations, invertibility, rank+nullity
