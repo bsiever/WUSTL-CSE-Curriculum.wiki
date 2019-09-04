@@ -107,9 +107,9 @@ Lecture three times a week for 50 minutes
    - The course content is fairly similar.  ESE 326 might be a better fit for the CS students with a bit more focus on the applications of probability and statistics.  Students in ESE 326, however, are not exposed to statistical software such as SAS and the programming language R.
 
 
-### Peers (TODO: Jon)
+### 4 Peers (TODO: Jon)
 
-#### Peer 1
+#### 4.1 Peer 1
 Stanford: 
 http://web.stanford.edu/class/cs109/
 
@@ -117,7 +117,7 @@ Topics: combinatorics, random variables, mean and variance, independence, probab
 
 Why have a CS specific prob/stats course: 1/3 of class devoted to applying these concepts in ways relevant to CS: hashing, data analysis, inference, and machine learning
 
-#### Peer 2
+#### 4.2 Peer 2
 CMU - Probability and computing
 http://www.cs.cmu.edu/~harchol/PnC/class.html
 Part I : Probability on events. Everything about discrete random variables and continuous random variables, higher moments, conditioning, Bayes, Laplace transforms, z-transforms, tails, dominance. Simulation of random variables. Heavy-tailed distributions.
@@ -131,11 +131,17 @@ _I suggest that after we identified the content, we can have a small targeted su
 
 ## Matrix/Linear Algebra (Marion)
 
-### WashU Courses: MATH 309 (others: ?[ESE318](https://www.coursicle.com/wustl/courses/ESE/318/))
-
 #### Required By: cse416a, cse417t, cse468t, cse517a, cse518a, cse559a, cse543t, cse586a
 
-#### Content Covered
+### 1. Potential Learning Outcomes
+
+### 2. Topics Covered
+
+### 3. WashU Courses
+
+#### 3.1 MATH 309 (others: ?[ESE318](https://www.coursicle.com/wustl/courses/ESE/318/))
+
+##### Content Covered
 [SPRING 2019](https://wustl.app.box.com/s/a6waxt7v8r9sba6tyz4nclsrx0qo6w2m):
 - Linear Equations
 - Matrices, Matrix Operations, Inverse, Determinant, Cramer's Rule, Matrix Rank
@@ -153,14 +159,14 @@ _I suggest that after we identified the content, we can have a small targeted su
 Other semesters: 
 - [Fall 2018](https://www.math.wustl.edu/~matkerr/309/): Quadratic Forms, Singular Value Decomposition (SVD)
 
-#### Pedagogy / Delivery
+##### Pedagogy / Delivery
 Lectures, assignent, 2 midterms, 1 final exam
 
-#### Learning Outcomes
+##### Learning Outcomes
 
-### Peers
+### 4 Peers
 
-#### CMU: [21_241](http://www.math.cmu.edu/~handron/21_241/schedule.html): Matrices and Linear Transformations --> course book [LA Modern Introduction](http://www.amazon.com/Linear-Algebra-Introduction-David-Poole/dp/1285463242/ref=sr_1_1?s=books&ie=UTF8&qid=1440704032&sr=1-1&keywords=poole+linear+algebra)
+#### 4.1 CMU: [21_241](http://www.math.cmu.edu/~handron/21_241/schedule.html): Matrices and Linear Transformations --> course book [LA Modern Introduction](http://www.amazon.com/Linear-Algebra-Introduction-David-Poole/dp/1285463242/ref=sr_1_1?s=books&ie=UTF8&qid=1440704032&sr=1-1&keywords=poole+linear+algebra)
 
 - Content Covered
   - Systems of Linear Equations 
@@ -188,7 +194,7 @@ Lectures, assignent, 2 midterms, 1 final exam
   - Develop your ability to reason mathematically: to think precisely about mathematical problems and express yourself clearly in writing.
 
 
-#### UIUC
+#### 4.2 UIUC
 
 #### Issues/Identified Missing Content
 _I suggest that after we identified the content, we can have a small targeted survey/chat with instructors of upper level courses to gauge what, if anything, is missing._ 
@@ -201,9 +207,9 @@ _I suggest that after we identified the content, we can have a small targeted su
 
 ## Calc Series (Jon)
 
-#### WashU Courses: MATH 131(Calc 1), MATH 132(Calc 2), MATH 233(Calc 3) (others: ?)
-
 #### Required By: CSE 217A, CSE 417T, CSE 511A, CSE 515T(via 417T), CSE 516A, CSE 517A(via 417T), CSE 518A, CSE 519T(via 511A), CSE 543T(Calc 1 only), CSE 585T 
+
+#### 3 WashU Courses: MATH 131(Calc 1), MATH 132(Calc 2), MATH 233(Calc 3) (others: ?)
 
 ### Content Covered
 #### MATH 131:
