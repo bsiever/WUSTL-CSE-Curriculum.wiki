@@ -44,6 +44,10 @@ Nice-to-have:
 calc: ability to evaluate simple integrals for, e.g., upper and lower bounds
 prob/stat: tail inequalities (Markov, Chebyshev), Bonferroni inequalities, maybe geometric random variables?
 
+#### Brendan 
+I am honestly more concerned about the material (counting, proof by induction, basic discrete probability) that should be acquired in **CSE 240**, but that students swear they've never seen before when they arrive in CSE 347.
+
+
 ### CSE417T
 
 ### CSE511A (Will)
@@ -94,9 +98,6 @@ matrix/linear algebra: ability to recognize when a linear transformation can be 
 
 Nice-to-have: 
 matrix/linear algebra: Cramer's rule; prob/stats: proof of Central Limit Theorem
-
-Comments: 
-I am honestly more concerned about the material (counting, proof by induction, basic discrete probability) that should be acquired in **CSE 240**, but that students swear they've never seen before when they arrive in CSE 347.
 
 
 #### Others to be added
