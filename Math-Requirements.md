@@ -16,7 +16,10 @@
 
 ## Probability & Statistics (Todd)
 
-### Potential Learning Outcomes
+#### Required By: 
+CSE 416A, CSE 417T, CSE 511A, CSE 514A, CSE 516A, CSE 518A, CSE 538T, CSE 577M
+
+### 1. Potential Learning Outcomes
 - Apply key concepts of probability, including discrete and continuous random variables, probability distributions, conditioning, independence, expectations, and moments.
 - Define and explain the different statistical distributions (e.g., normal, log-normal, Poisson, Weibull) and the typical phenomena that each distribution often describes.
 - Apply the basic rules and theorems in probability including Bayes’s theorem and the Central Limit Theorem (CLT).
@@ -36,7 +39,7 @@ with absorbing states.
 - How to translate real-world problems into probability models.
 
 
-### Topics Covered
+### 2. Topics Covered
 Probability, Permutations & Combinations
 General Rules, Conditional Prob., Independence 
 Bayes Theorem
@@ -59,12 +62,11 @@ Properties of Estimators
 Confidence Interval Estimation and Hypothesis Testing
 
 
-### WashU Courses: ESE 326 (others: Math 3200 --> TODO: check content/learning outcomes)
+### 3. WashU Courses 
 
-#### Required By: 
-CSE 416A, CSE 417T, CSE 511A, CSE 514A, CSE 516A, CSE 518A, CSE 538T, CSE 577M
+#### 3.1 ESE 326 (others: Math 3200 --> TODO: check content/learning outcomes)
 
-#### Content Covered
+##### Content Covered
 [Fall 2017](https://acadinfo.wustl.edu/syllabus/syllabus/201705/E/E35/326/01):
 
 Study of probability and statistics together with engineering applications. 
@@ -81,15 +83,15 @@ Study of probability and statistics together with engineering applications.
     - design and analysis of experiments, estimation, hypothesis testing. 
 
 
-#### Pedagogy / Delivery
+##### Pedagogy / Delivery
 
 
-#### Learning Outcomes
+##### Learning Outcomes
 
 
-### Math 3200 - Elementary to Intermediate Statistics and Data Analysis [Spring 2019](https://www.math.wustl.edu/~nasyring/teaching.html) 
+#### 3.2 Math 3200 - Elementary to Intermediate Statistics and Data Analysis [Spring 2019](https://www.math.wustl.edu/~nasyring/teaching.html) 
 
-#### Content Covered
+##### Content Covered
  - An introduction to probability and statistics
      - Discrete and continuous random variables
      - Mean and variance
@@ -98,10 +100,10 @@ Study of probability and statistics together with engineering applications.
      - linear regression, single factor analysis of variance, nonparametric methods.
  - Statistical software is also introduced (SAS and R) 
 
-#### Pedagogy / Delivery
+##### Pedagogy / Delivery
 Lecture three times a week for 50 minutes
 
-### Comparison of ESE 326 and MATH 3200:
+#### 3.3 Comparison of ESE 326 and MATH 3200:
    - The course content is fairly similar.  ESE 326 might be a better fit for the CS students with a bit more focus on the applications of probability and statistics.  Students in ESE 326, however, are not exposed to statistical software such as SAS and the programming language R.
 
 
