@@ -24,7 +24,8 @@
 ## What math content do our courses need? 
 List course(s) below and indicate if or to what extend the above courses cover the needs. 
 
-#### CSE347
+### CSE347 
+#### Kunal
 The math requirements for 347 are not really covered well in the above listed content. In particular, we generally need students to be comfortable with discrete probability, combinatorics, how to write proofs and some number theory.
 
 * Discrete probability topics used: Indicator random variables, linearity of expectation, union bound, markov's inequality, Chebyshev and Chernoff bounds.
@@ -34,15 +35,37 @@ The math requirements for 347 are not really covered well in the above listed co
 
 Some of this stuff is meant to be covered by 240, but the students are not really prepared for it when they come to 347.  In particular, they find it hard to set up random variables and manipulate probabilities and expectations.  Writing and understanding proofs is the biggest challenge. 
 
-#### CSE417T
+#### Jeremy
+calc: ability to take a derivative to analytically minimize a function.
+prob/stat: knowing what expectation is, how to compute it, and its linearity; Bernoulli random variables; ability to compute simple conditional and marginal probabilities and understand simple random processes.
+linear algebra: know how to multiply two matrices or a vector and a matrix
 
-#### CSE511A
+Nice-to-have: 
+calc: ability to evaluate simple integrals for, e.g., upper and lower bounds
+prob/stat: tail inequalities (Markov, Chebyshev), Bonferroni inequalities, maybe geometric random variables?
 
-#### CSE517A
+### CSE417T
 
-#### CSE515T
+### CSE511A (Will)
+Calc 3: Enough calculus to understand gradient descent. Essentially, they just need to perform differentiations. 
+Probability and Stats: Basic probability theory; stationary distributions
 
-#### CSE559
+### CSE517A
+
+### CSE515T
+
+### CSE559
+
+### CSE 544T - Special Topics in Computer Science Theory (Brendan)
+matrix/linear algebra: spectral decomposition (eigenvectors/values); prob/stats: expected value/moments, standard estimators (e.g., sample mean), concentration inequalities (e.g., Chebyshev)
+
+matrix/linear algebra: ability to recognize when a linear transformation can be represented by a spectral decomposition and to write a formula for the decomposition. prob/stats: comfort with calculations involving expected value, ability to apply concentration inequalities to derive high-probability bounds/confidence intervals.
+
+Nice-to-have: 
+matrix/linear algebra: Cramer's rule; prob/stats: proof of Central Limit Theorem
+
+Comments: 
+I am honestly more concerned about the material (counting, proof by induction, basic discrete probability) that should be acquired in **CSE 240**, but that students swear they've never seen before when they arrive in CSE 347.
 
 
 #### Others to be added
