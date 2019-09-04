@@ -10,33 +10,35 @@ This page is a place to collect info to guide our discussion of 347's curriculum
    * be an "informed user" of algorithms     
 
 ## Proposed learning objectives
-* Analysis: 
-* Algorithms:
-1. Identifying problems in each category covered by the course; being able to categorize new problems as likely to be solvable by each category of techniques (greedy, DP, etc.)
-2. Be able to design algorithms in each category to solve a variety of problems encountered in practice.
-* Soft skills: 
-1. Being able to convince other computer scientists of the correctness of one's arguments.
-2. Articulating formal arguments and moving from intuitions to proofs.
+   * understand and rigorously analyze a wide variety of algorithms encountered in practice  
+   * articulate what it means for a problem to be intractable, to recognize intractability in some cases, and to propose approaches to make progress on intractable problems
+   * be an "informed user" of algorithms
+   * (new) classify problems encountered in practice according to their structure as being likely solvable by the appropriate technique learned in the class
+   * (new) design algorithms to solve a variety of problems encountered in practice
+   * (new) construct convincing formal arguments to support correctness of algorithms
+   * (new) formally articulate intuitions about algorithms and translate them into formal proofs
 
-Definitely keep: DP, greedy, NP completeness and reductions, divide-and-conquer, flow, linearity of expectation (e.g. quicksort)
-Maybe keep: amortized analysis, randomized algs, online algs, approximation algs
+## Proposed topic coverage
+   * Essential: DP, greedy, NP completeness and reductions, divide-and-conquer, flow, linearity of expectation (e.g. quicksort)
+   * Recommended (cover subset at instructor's discretion): amortized analysis, randomized algs, online algs, approximation algs
 
-## Other suggestions/recommendations
+## Other issues raised, no definite recommendation:
+1. Testing methodology: Target student scores / target exam difficulty
+-- motivating question: is it a problem if average student exam score is very low (e.g. 50%)?
+-- principle: exams should be hard enough to test whether learning objectives are being met, but not impossible
 
-## Scratch work from discussion:
-1. Testing methodology: how hard to make tests?  Length?  Target student scores?
--- our idea: student scores on exams shouldn't all be too low, nor too high
--- exams should be hard enough to test whether learning objectives are being met, but not impossible
-2. Exam time
--- we wouldn't mind unlimited-time exams if AI issues could be addressed
+2. Exam time: in-class vs. take-home
+-- preference: take-home (no a priori reason to force time limit)
+-- obstacle: academic integrity issues
+-- tradeoff question: do we sacrifice AI integrity for the sake of giving honest students more time on exams?
+
 3. Course title
 -- should it be "Design and Analysis of Algorithms"?
+
 4. Course logistics
--- need to make sure we give students guaranteed support: TAs, prompt grading, etc.
+-- need to make sure we give students guaranteed support: reliable, well-equipped TAs, prompt grading, etc.
 
 # Peer-institution courses
-
-Please fill in the following info for each of the institutions listed:
 
 ## Stanford (Ron)   
 They require only one algorithms course and it looks more like our 247 than our 347.  Their Design and Analysis of Algorithms course is an elective, available on their theory and other tracks.  They cover NP completeness in a required, earlier course on mathematical foundations of CS, which looks like our 240 + finite state automata and turing machines.  They are on the quarter system so I'm not sure how they cover so much in a quarter. 
