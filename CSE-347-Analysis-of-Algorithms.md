@@ -24,19 +24,17 @@ This page is a place to collect info to guide our discussion of 347's curriculum
 
 ## Other issues raised, no definite recommendation:
 1. Testing methodology: Target student scores / target exam difficulty
--- motivating question: is it a problem if average student exam score is very low (e.g. 50%)?
--- principle: exams should be hard enough to test whether learning objectives are being met, but not impossible
+ - motivating question: is it a problem if average student exam score is very low (e.g. 50%)?
+ - principle: exams should be hard enough to test whether learning objectives are being met, but not impossible
 
 2. Exam time: in-class vs. take-home
--- preference: take-home (no a priori reason to force time limit)
--- obstacle: academic integrity issues
--- tradeoff question: do we sacrifice AI integrity for the sake of giving honest students more time on exams?
+ - preference: take-home (no a priori reason to force time limit)
+ - obstacle: academic integrity issues
+ - tradeoff question: do we sacrifice AI integrity for the sake of giving honest students more time on exams?
 
-3. Course title
--- should it be "Design and Analysis of Algorithms"?
+3. Course title: should it be "Design and Analysis of Algorithms"?
 
-4. Course logistics
--- need to make sure we give students guaranteed support: reliable, well-equipped TAs, prompt grading, etc.
+4. Course logistics: need to make sure we give students guaranteed support: reliable, well-equipped TAs, prompt grading, etc.
 
 # Peer-institution courses
 
