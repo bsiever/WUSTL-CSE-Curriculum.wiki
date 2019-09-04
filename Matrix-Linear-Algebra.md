@@ -18,18 +18,18 @@ Vectors:
 - understand vectors from algebraic and geometric point of view
 - be able to perform vector operations such as addition, scalar multiplication, dot products, (possibly/optional: cross and outer products)
 - understand vector projection
-- be able to solve (small) systems of linear equations using Gaussian elimination (possibly Gauss/Jordan elimination) by hand
-- know how at least one iterative method (Jacobi iteration, Gauss-Seidel method) works that can be used to solve (medium to large) linear systems computationally
+- apply Gaussian elimination to solve (small) systems of linear equations (possibly Gauss/Jordan elimination) by hand
+- know how at least one iterative method (Jacobi iteration, Gauss-Seidel method) used to solve (medium to large) linear systems computationally works
 - be aware of numerical issues when solving (medium to large) linear systems computationally 
 - understand spanning sets and linear independence
 
 Matrices:
-- me able to compute matrix operations (addition, element-wise multiplication, matrix multiplication; possibly/optional: outer products) on small matrices
+- be able to compute matrix operations (addition, element-wise multiplication, matrix multiplication; possibly/optional: outer products) on small matrices
 - possibly/optional: be able to perform operations on block/partitioned matrices 
 - understand what the following are and how to compute them: matrix powers, transpose of a matrix, inverse of a matrix
 - be aware of properties of matrix operations (commutativity, associativity, distributivity, multiplicative identity etc.) and matrix transposes -> all of those will be helpful to handle matrix equations
 - know when a matrix is invertible 
-- be able to compute the inverse of small invertible matrices (using Gauss-Jordan)
+- apply Gauss-Jordan to compute the inverse of small invertible matrices
 - be aware of at least one method to compute matrix inverses of medium to large matrices computationally (e.g., via LU factorization)
 - be able to compute determinants of small matrices
 - understand how determinants can be used to solve (square) systems of linear equations (Cramer's Rule)
