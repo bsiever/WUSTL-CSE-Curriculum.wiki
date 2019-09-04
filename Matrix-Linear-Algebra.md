@@ -14,6 +14,7 @@ Students will have a good understanding of:
 - The spectral theorem and quadratic forms
 
 ### My take on it (Marion):
+Vectors: 
 - understand vectors from algebraic and geometric point of view
 - be able to perform vector operations such as addition, scalar multiplication, dot products, (possibly/optional: cross and outer products)
 - understand vector projection
@@ -21,9 +22,30 @@ Students will have a good understanding of:
 - know how at least one iterative method (Jacobi iteration, Gauss-Seidel method) works that can be used to solve (medium to large) linear systems computationally
 - be aware of numerical issues when solving (medium to large) linear systems computationally 
 - understand spanning sets and linear independence
-- me able to compute matrix operations (addition, element-wise multiplication, matrix multiplication) on small matrices
+
+Matrices:
+- me able to compute matrix operations (addition, element-wise multiplication, matrix multiplication; possibly/optional: outer products) on small matrices
+- possibly/optional: be able to perform operations on block/partitioned matrices 
+- understand what the following are and how to compute them: matrix powers, transpose of a matrix, inverse of a matrix
+- be aware of properties of matrix operations (commutativity, associativity, distributivity, multiplicative identity etc.) and matrix transposes -> all of those will be helpful to handle matrix equations
+- know when a matrix is invertible 
+- be able to compute the inverse of small invertible matrices (using Gauss-Jordan)
+- be aware of at least one method to compute matrix inverses of medium to large matrices computationally (e.g., via LU factorization)
 - be able to compute determinants of small matrices
-- 
+- understand how determinants can be used to solve (square) systems of linear equations (Cramer's Rule)
+
+Eigenvalues/Eigenvectors:
+- be able to recognize eigenvalue problems 
+- be able to compute eigenvalues for small matrices using the characteristic polynomial 
+- understand how matrix diagonalization is helpful to find eigenvalues and eigenvectors
+- be aware of at least one method to compute the eigenvalues/eigenvectors of a medium to large matrix  computationally (e.g., via power iteration)
+
+Orthogonality: 
+- understand the key concepts of linear algebra: subspace, basis, dimension, rank
+- understand what orthogonal and orthonormal sets of vectors, as well as orthogonal matrices are 
+- apply the Gram-Schmidt process to compute an orthogonal basis
+- understand the relation of Gram-Schmidt to QR factorization and acknowledge it's usefulness to numerically compute eigenvalues (OR algorithm)  
+
 
 From faculty survey: 
 - ability to recognize when a linear transformation can be represented by a spectral decomposition and to write a formula for the decomposition
