@@ -50,11 +50,42 @@ prob/stat: tail inequalities (Markov, Chebyshev), Bonferroni inequalities, maybe
 Calc 3: Enough calculus to understand gradient descent. Essentially, they just need to perform differentiations. 
 Probability and Stats: Basic probability theory; stationary distributions
 
-### CSE517A
+### CSE517A (Marion)
+Prob/Stats: joint, marginal, and conditional probability, independence, common distributions for random variables and vectors/multivariate distributions (normal as "one" example), expectation and variance 
+
+Learning outcomes: be aware of the different distributions for continuous, discrete, binary, and ordinal random variables; being able to derive Bayes Rule from the definition of conditional probabilities; understanding what independence means; being aware of the fact that marginal distributions are sums or integrals
+
+
+Matrix Algebra: stating, manipulating, and optimizing over matrix equations; inner vs outer product; matrix rank; positive  definiteness and how to show/check that a matrix is p(s)d; vector spaces and bases; matrix inverse and transpose; transpose of a product 
+
+Learning outcomes: be comfortable with handling matrices, including manipulating matrix equations and taking derivates wrt vectors; being able to compute expected values and variances of common distributions using the definitions; awareness that matrix dimensions need to be carefully defined and checked when dealing with matrix equations
+
+Nice-to-have: 
+Matrix Algebra: PCA/SVD, QR decomposition
+
 
 ### CSE515T
 
-### CSE559
+### CSE559A (Ayan)
+Prob/Stats: Distributions of discrete and continuous random variables, multi-variate distributions for random vectors, computing distributions of random variables that are functions of other random variables.
+Matrix Algebra: Matrix vector operations (transpose, multiplication, inner product, inverse, etc.), methods for solving linear systems, eigen and singular-value decompositions, rank of a matrix and singular matrices, linear independence, linear spaces and subspaces, orthogonal and orthonormal basis vectors, orthonormal/unitary transforms.
+
+### CSE 538T (Roch)
+Sample space & events; conditional probabilities; various probability laws, e.g., bayes law; discrete and continuous random variables; probabilities and densities; expectation & variance; joint probabilities; generating functions; random sums of random variables; sample paths, convergence and averages
+
+The ability to compute metrics of interest and understand which notion of probability apply in different settings.
+
+
+Nice-to-have: 
+measure theory; various notions of convergence, e.g., in distribution, in probability, almost surely; Laplace transforms, confidence intervals and various notions of statistical significance
+
+Commets: 
+My experience based on the sample of students I have interacted with is that most are **totally ill-prepared when it comes to mastering basic probability concepts and tools**
+
+### CSE 585T (Bek also for large-scale optimization (new/future course))
+Eigenvalues/eigenvectors; subspaces; matrix norms; various norm inequalities; SVD; various multivariable probability distributions (Normal and Laplace); mean, variance, and covariance; conditional mean, variance, and covariance; statistical independence
+
+Be comfortable to think in finite (n-) dimensional inner-product spaces and basic manipulations of multivariable probability distributions
 
 ### CSE 544T - Special Topics in Computer Science Theory (Brendan)
 matrix/linear algebra: spectral decomposition (eigenvectors/values); prob/stats: expected value/moments, standard estimators (e.g., sample mean), concentration inequalities (e.g., Chebyshev)
