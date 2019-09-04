@@ -6,22 +6,23 @@ This page is a place to collect info to guide our discussion of 247's curriculum
 * *Pedagogy/delivery*: weekly: one 1.5 hr lecture, one 1.5 hr studio   
 * *Learning objectives*: per-module learning objectives currently on each module's page (no global list yet)   
 
-## Proposed learning objectives:
-* Analysis: 
-* Data structures:
-* Algorithms:
-* Soft skills: debugging proficiency
+## Proposed learning objectives
+No change from current per-module objectives on course website.
 
-## Other suggestions / recommendations
-1. List prereq skills more specifically?  --proof by induction etc.
-2. HW0 for prereq skills?
+## Course material
+Material is stable as-is and comparable with similar courses at peer institutions.  No changes recommended.
+* Essential topics: asymptotic complexity, priority queues, solving recurrences, sorting, hashing, balanced binary search trees, graph search and single-source shortest-path algorithms, minimum spanning trees, greedy algorithms and exchange arguments.
+* Flexible topics: examples of data structs/algorithms in "essential" categories, e.g. red-black trees vs. AVL trees for balanced BSTs.
 
-## Scratch discussion
-1. Give students less skeleton code? --might help debugging
+## Suggestions / recommendations
+1. Give short list of prereq skills in course listing: summations, proofs by induction.  Revisit prereqs page on course website.
+2. Create a new assignment: HW0 to test prereq skills / turnin workflow.
+
+## Issues discussed
+1. Programming maturity: what role does 247 play in developing it?
+ * Should we provide less skeleton code to students?  Less would help them gain autonomy and debug faster; more allows for more assignments in less time.
 
 # Peer-institution courses
-
-Please fill in the following info for each of the institutions listed:
 
 ## Stanford (Ron)   
 They require only one algorithms course and it looks more like our 247 than our 347.  Their Design and Analysis of Algorithms course is an elective, available on their theory and other tracks.  They cover NP completeness in a required, earlier course on mathematical foundations of CS, which looks like our 240 + finite state automata and turing machines.  They are on the quarter system so I'm not sure how they cover so much in a quarter. 
