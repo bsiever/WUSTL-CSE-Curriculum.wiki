@@ -1,8 +1,8 @@
 ## Outcomes: 
 
 - Calc Series: fine
-- Prob/Stats: ESE 326 seems fine 
-   - Math 3200: TODO assess
+- Prob/Stats: ESE 326 seems fine (uses applications/context)
+   - Math 3200: less applications; but introduces statistical software (R/SAS)
    - peers: Stanford and CMU
 - Matrix Algebra: 
    - ESE 318 is listed as equivalent to Math 309 
