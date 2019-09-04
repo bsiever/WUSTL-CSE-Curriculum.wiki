@@ -25,7 +25,7 @@
 List course(s) below and indicate if or to what extend the above courses cover the needs. 
 
 ### CSE347 
-#### Kunal
+#### Kunal:
 The math requirements for 347 are not really covered well in the above listed content. In particular, we generally need students to be comfortable with discrete probability, combinatorics, how to write proofs and some number theory.
 
 * Discrete probability topics used: Indicator random variables, linearity of expectation, union bound, markov's inequality, Chebyshev and Chernoff bounds.
@@ -35,7 +35,7 @@ The math requirements for 347 are not really covered well in the above listed co
 
 Some of this stuff is meant to be covered by **240**, but the students are not really prepared for it when they come to 347.  In particular, they find it hard to set up random variables and manipulate probabilities and expectations.  Writing and understanding proofs is the biggest challenge. 
 
-#### Jeremy
+#### Jeremy:
 calc: ability to take a derivative to analytically minimize a function.
 prob/stat: knowing what expectation is, how to compute it, and its linearity; Bernoulli random variables; ability to compute simple conditional and marginal probabilities and understand simple random processes.
 linear algebra: know how to multiply two matrices or a vector and a matrix
@@ -44,11 +44,15 @@ Nice-to-have:
 calc: ability to evaluate simple integrals for, e.g., upper and lower bounds
 prob/stat: tail inequalities (Markov, Chebyshev), Bonferroni inequalities, maybe geometric random variables?
 
-#### Brendan 
+#### Brendan: 
 I am honestly more concerned about the material (counting, proof by induction, basic discrete probability) that should be acquired in **CSE 240**, but that students swear they've never seen before when they arrive in CSE 347.
 
 
 ### CSE417T
+
+### CSE 452A
+
+### CSE 468T
 
 ### CSE511A (Will)
 Calc 3: Enough calculus to understand gradient descent. Essentially, they just need to perform differentiations. 
@@ -99,8 +103,10 @@ matrix/linear algebra: ability to recognize when a linear transformation can be 
 Nice-to-have: 
 matrix/linear algebra: Cramer's rule; prob/stats: proof of Central Limit Theorem
 
-
-#### Others to be added
+### CSE 543T
+### CSE 514A
+### CSE 516A
+### CSE 518A
 
 ## Identified missing math content in CSE requirements
 
