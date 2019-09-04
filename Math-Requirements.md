@@ -6,7 +6,7 @@
    - peers: Stanford and CMU
 - Matrix Algebra: 
    - ESE 318 is listed as equivalent to Math 309 
-       - does not seem to be a good fit for CS students: TODO remove 
+       - does not seem to be a good fit for CS students: TODO remove from requirements/webpage!
    - room for improvement in terms of content covered
    - content varies form instructor to instructor
    - **applications/context in CS is totally missing, however deemed important for CS students** 
