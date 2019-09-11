@@ -59,7 +59,7 @@ This seems to be a combo of our 247 and 347; looks like a lot to cover in one se
 Not required (only 247-equivalent is required); required for Algorithms "track" only.  
 
 ## UIUC (Jeremy)   
-* *CS 374*   
+* *CS 374: Intro to algorithms and models of computation*
 * *Topics covered*: 
 string, languages, and regular expressions
 
