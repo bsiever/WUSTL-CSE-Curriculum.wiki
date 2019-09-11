@@ -59,13 +59,70 @@ This seems to be a combo of our 247 and 347; looks like a lot to cover in one se
 Not required (only 247-equivalent is required); required for Algorithms "track" only.  
 
 ## UIUC (Jeremy)   
-* *Course title / [link to website]()*   
+* *CS 374*   
 * *Topics covered*: 
+string, languages, and regular expressions
+
+DFAs, NFAs, proving nonregularity
+
+CFLs
+
+Turing machine
+
+recursive algorithms
+
+divide-and-conquer (multiplication, selection)
+
+backtracking search
+
+DP (text segmentation, edit distance, optimal BSTs)
+
+graph algorithms (DFS, topological sort, strongly-connected components)
+
+shortest paths (Dijkstra, Bellman-Ford, Floyd-Warshall)
+
+MST
+
+P and NP, Cook's Theorem
+
+hardness via reductions
+
+undecidability + Rice's theorem
 * *Pedagogy/delivery*: 
-* *Learning objectives*: 
+* *Learning objectives*: mixes algorithms and automata theory, and probably doesn't go as deep on either as we do in 347 + 547.  Seems to be a "terminal" theory course; the advanced course that is prereq for graduate theory courses, CSE 473, looks more like our 347.
 
 ## MIT (Jeremy)
-* *Course title / [link to website]()*   
+* *6.046J Design and Analysis of Algorithms*   
 * *Topics covered*: 
+Interval schedling as intro (just like 347)
+
+Divide-and-conquer algorithms (medians, convex hull, more interval scheduling, Strassen, FFT)
+
+B-trees
+
+van Emde Boas trees
+
+Union-find + amortized analysis
+
+randomized algorithms (matrix multiply, quicksort + quickmedian, skip lists, universal hashing)
+
+dynamic programming (range trees, all-pairs shortest paths)
+
+greedy algorithms (MST and others)
+
+"incremental improvement" (max flow/min cut, maximum matching, etc)
+
+linear programming and the idea of reduction
+
+complexity (P, NP, NP-completness, reductions)
+
+approximation algorithms
+
+distributed algorithms (synchronous and asynchronous)
+
+cryptography (hash functions, ciphers)
+
+cache-oblivious algorithms
+
 * *Pedagogy/delivery*: 
-* *Learning objectives*: 
+* *Learning objectives*: seems like 347++ in terms of topics.  Follow-on course is 6.854, which is like our 541 but has more stuff in it and is taught by a famous algorithms guy
