@@ -47,24 +47,34 @@ Looks very similar to 247.
 * *CS 255 Data structures*   
 * *Topics covered*: 3 weeks of OO design concepts
 lists
+
 stacks and queues
+
 iterators
 
 trees
 BSTs
+
 AVL trees
+
 k-d trees
+
 B-trees
 
 hashing (3 lectures)
 
 heaps
+
 disjoint sets
 
 graphs
+
 BFS
+
 DFS
+
 MST
+
 shortest paths (single-source and all-pairs)
 * *Pedagogy/delivery*: 
 * *Learning objectives*: shoves in OO design; otherwise, lots of commonality with 247
@@ -73,25 +83,34 @@ shortest paths (single-source and all-pairs)
 * *6.006: Introduction to Algorithms*
 * *Topics covered*: "Algorithmic thinking"
 "Models of Computation" (compuational cost)
+
 sorting (insertion, merge)
+
 binary heaps
+
 BSTs
+
 AVL trees
+
 counting and radix sort, information-theoretic lower bounds
 
 hashing (chained)
+
 hashing (open-addressing)
+
 other hashing (Karp-Rabin, crypto hashing)
 
 bignum arithmetic
+
 floating-point math (square-root finding, Newton's method)
 
 BFS
+
 DFS + topological sort
+
 Shortest paths (Dijkstra, Bellman-Ford)
 
-Dynamic programming
-(numerous variants)
+Dynamic programming (numerous variants)
 
 "advanced topics" - complexity, "research topics"
 * *Pedagogy/delivery*: 
