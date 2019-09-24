@@ -22,16 +22,17 @@ going from a problem specification -> OOP software. Design process for determini
 this course has other goals aside from OOP. I would expect peers focus an entire course strictly on OOP (maybe using purely OO language rather than C++)
 
 ## Delivery: 
-lecture + active learning. Typically 30 minute lecture and 50 minute studio time per class.
+lecture + active learning. Typically 40 minute lecture and 40 minute studio time per class.
 
 ## Learning Objectives:
-1. Gain proficiency with the C++ programming language, the STL, and functional programming. A student should be able to implement a functional program using C++.
-2. Be able to manage heap memory of a program effectively, using direct memory allocation/deallocation or smart pointers
-3. Gain awareness of memory lifetime errors and type safety issues introduced in C/C++ and be able to develop code without memory bugs.
-4. Successfully use the debugger to identify and fix bugs in code
-5. Design a class using the principles of OOP
-6. Successfully combine several classes together (via inheritance and object composition) to accomplish a more complex set of functionality, keeping code flexibility and extensibility in mind
-7. Be able to identify, communicate about, and implement design patterns in software
+1. Demonstrate proficiency with the C++ programming language, the STL, and functional programming. A student should be able to implement a functional program using C++.
+2. Ability to manage heap memory of a C++ program effectively, using direct memory allocation/deallocation or smart pointers (allocation library details are not taught)
+3. Gain awareness of memory lifetime errors and type safety issues introduced in C/C++.
+4. Ability to use the debugger (GUI, not terminal based) to trace and examine program execution.
+5. Design a class using the principles of OOP (encapsulation, abstraction)
+6. Combine several classes (via inheritance or object composition) to accomplish a more complex set of functionality
+7. Adopt a mindset of thinking about OOP design with goals of flexibility, reusability, and extensibility.
+8. Be able to identify, communicate about, and implement design patterns in OOP software.
 
 
 # Similar Peer Courses
