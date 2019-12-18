@@ -69,6 +69,10 @@ Linear algebra
 - eigenvalue decomposition
 - semidefiniteness and its implications
 
+1) the ability to reason probabilistically 
+2) the ability to prove theorems using the relevant mathematical concepts 
+3) strong intuitive grasp of the important ideas
+
 ### CSE 452A
 
 ### CSE 468T
