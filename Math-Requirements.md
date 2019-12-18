@@ -73,9 +73,14 @@ Linear algebra
 2) the ability to prove theorems using the relevant mathematical concepts 
 3) strong intuitive grasp of the important ideas
 
-### CSE 452A
+### CSE 452A (Tao)
+Matrix Algebra (MATH 309)
+- Solving linear equations; basic matrix operations.
+- Being able to apply matrix algebra to problems in computer graphics, such as transformations and solving radiosity equations.
 
-### CSE 468T
+### CSE 468T (Ron)
+Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310)
+
 
 ### CSE511A (Will)
 Calc 3: Enough calculus to understand gradient descent. Essentially, they just need to perform differentiations. 
@@ -95,7 +100,16 @@ Nice-to-have:
 Matrix Algebra: PCA/SVD, QR decomposition
 
 
-### CSE515T
+### CSE515T (Roman)
+Multivariate calculus: integration, differentiation, gradients, optimization. Matrix algebra: solving linear systems, matrix factorization, eigendecompositions. 
+
+Probability: discrete and continuous random variables, expectation, variance, probability density functions, common distributions (uniform, normal, etc.). 
+
+Machine learning: supervised machine learning, regression, classification, least squares, linear methods.
+
+Numerically stable computation.
+
+Ultimately: mathematical maturity.
 
 ### CSE559A (Ayan)
 Prob/Stats: Distributions of discrete and continuous random variables, multi-variate distributions for random vectors, computing distributions of random variables that are functions of other random variables.
@@ -127,9 +141,24 @@ Nice-to-have:
 matrix/linear algebra: Cramer's rule; prob/stats: proof of Central Limit Theorem
 
 ### CSE 543T
-### CSE 514A
-### CSE 516A
-### CSE 518A
+### CSE 514A (Weixiong)
+Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310), cse247, cse131
+- knowledge of data structures/algorithms, probability and statistics, one programming language.  
+- knowledge of matrix algebra is a plus
+- basic data analytic skills
+
+### CSE 516A (Sanmay)
+Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310)
+
+Basically, I expect some mathematical maturity, and ability to reason algorithmically. If students are not comfortable with calculus and probability, or with thinking about algorithms, they will have a hard time in this class.
+
+Some prior exposure to artificial intelligence, machine learning, game theory, and microeconomics may be helpful, but is not required. 
+
+### CSE 518A (CJ)
+Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310), Matrix Algebra (MATH 309), CSE247
+
+mostly require basic understanding of the concepts (e.g., when I write a conditional probability, they need to know what it means)
+
 
 ## Identified missing math content in CSE requirements
 
