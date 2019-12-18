@@ -50,6 +50,23 @@ I am honestly more concerned about the material (counting, proof by induction, b
 
 ### CSE417T
 
+Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310), Matrix Algebra (MATH 309)
+
+#### Sanmay:
+All the stuff in the above classes. 
+
+#### Henry Chai: 
+Multivariable calculus 
+- ability to compute gradients/partial derivatives
+- geometric understanding of inner/outer products
+Probability theory 
+- understanding of and ability to manipulate basic concepts e.g. expected value, variance
+- conditional probabilities and Bayes' theorem
+- familiarity with basic identities and distributions
+Linear algebra 
+- eigenvalue decomposition
+- semidefiniteness and its implications
+
 ### CSE 452A
 
 ### CSE 468T
