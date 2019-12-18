@@ -11,7 +11,7 @@
    - content varies form instructor to instructor
    - **applications/context in CS is totally missing, however deemed important for CS students** 
 - TODO: identify content/learning outcomes that are missing, but required by upper-level courses
-   - solicit input from faculty teaching upper-level courses --> TODO: Marion
+   - input from faculty teaching upper-level courses is listed below. 
    - [Google form](https://forms.gle/tEATHzCuTo7W85Fx5)
 
 ## [Probability and Statistics](https://github.com/bsiever/WUSTL-CSE-Curriculum/wiki/Probability-&-Statistics) (Todd)
