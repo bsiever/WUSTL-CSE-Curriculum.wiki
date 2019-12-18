@@ -83,10 +83,14 @@ Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310)
 
 
 ### CSE511A (Will)
+Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310)
+
 Calc 3: Enough calculus to understand gradient descent. Essentially, they just need to perform differentiations. 
 Probability and Stats: Basic probability theory; stationary distributions
 
 ### CSE517A (Marion)
+Probability and Statistics (e.g. ESE326, MATH 310), Matrix Algebra (MATH 309)
+
 Prob/Stats: joint, marginal, and conditional probability, independence, common distributions for random variables and vectors/multivariate distributions (normal as "one" example), expectation and variance 
 
 Learning outcomes: be aware of the different distributions for continuous, discrete, binary, and ordinal random variables; being able to derive Bayes Rule from the definition of conditional probabilities; understanding what independence means; being aware of the fact that marginal distributions are sums or integrals
@@ -101,6 +105,8 @@ Matrix Algebra: PCA/SVD, QR decomposition
 
 
 ### CSE515T (Roman)
+Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310), Matrix Algebra (MATH 309), Only ESE 326 is listed, but MATH 233, 309 are also required implicitly.
+
 Multivariate calculus: integration, differentiation, gradients, optimization. Matrix algebra: solving linear systems, matrix factorization, eigendecompositions. 
 
 Probability: discrete and continuous random variables, expectation, variance, probability density functions, common distributions (uniform, normal, etc.). 
@@ -112,10 +118,14 @@ Numerically stable computation.
 Ultimately: mathematical maturity.
 
 ### CSE559A (Ayan)
+Probability and Statistics (e.g. ESE326, MATH 310), Matrix Algebra (MATH 309)
+
 Prob/Stats: Distributions of discrete and continuous random variables, multi-variate distributions for random vectors, computing distributions of random variables that are functions of other random variables.
 Matrix Algebra: Matrix vector operations (transpose, multiplication, inner product, inverse, etc.), methods for solving linear systems, eigen and singular-value decompositions, rank of a matrix and singular matrices, linear independence, linear spaces and subspaces, orthogonal and orthonormal basis vectors, orthonormal/unitary transforms.
 
 ### CSE 538T (Roch)
+Probability and Statistics (e.g. ESE326, MATH 310)
+
 Sample space & events; conditional probabilities; various probability laws, e.g., bayes law; discrete and continuous random variables; probabilities and densities; expectation & variance; joint probabilities; generating functions; random sums of random variables; sample paths, convergence and averages
 
 The ability to compute metrics of interest and understand which notion of probability apply in different settings.
@@ -133,6 +143,8 @@ Eigenvalues/eigenvectors; subspaces; matrix norms; various norm inequalities; SV
 Be comfortable to think in finite (n-) dimensional inner-product spaces and basic manipulations of multivariable probability distributions
 
 ### CSE 544T - Special Topics in Computer Science Theory (Brendan)
+Probability and Statistics (e.g. ESE326, MATH 310), Matrix Algebra (MATH 309)
+
 matrix/linear algebra: spectral decomposition (eigenvectors/values); prob/stats: expected value/moments, standard estimators (e.g., sample mean), concentration inequalities (e.g., Chebyshev)
 
 matrix/linear algebra: ability to recognize when a linear transformation can be represented by a spectral decomposition and to write a formula for the decomposition. prob/stats: comfort with calculations involving expected value, ability to apply concentration inequalities to derive high-probability bounds/confidence intervals.
