@@ -25,6 +25,8 @@
 List course(s) below and indicate if or to what extend the above courses cover the needs. 
 
 ### CSE347 
+CSE 247
+
 #### Kunal:
 The math requirements for 347 are not really covered well in the above listed content. In particular, we generally need students to be comfortable with discrete probability, combinatorics, how to write proofs and some number theory.
 
@@ -49,7 +51,6 @@ I am honestly more concerned about the material (counting, proof by induction, b
 
 
 ### CSE417T
-
 Calc III (MATH 233), Probability and Statistics (e.g. ESE326, MATH 310), Matrix Algebra (MATH 309)
 
 #### Sanmay:
@@ -138,6 +139,8 @@ Commets:
 My experience based on the sample of students I have interacted with is that most are **totally ill-prepared when it comes to mastering basic probability concepts and tools**
 
 ### CSE 585T (Bek also for large-scale optimization (new/future course))
+Probability and Statistics (e.g. ESE326, MATH 310), Matrix Algebra (MATH 309)
+
 Eigenvalues/eigenvectors; subspaces; matrix norms; various norm inequalities; SVD; various multivariable probability distributions (Normal and Laplace); mean, variance, and covariance; conditional mean, variance, and covariance; statistical independence
 
 Be comfortable to think in finite (n-) dimensional inner-product spaces and basic manipulations of multivariable probability distributions
