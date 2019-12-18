@@ -59,10 +59,12 @@ All the stuff in the above classes.
 Multivariable calculus 
 - ability to compute gradients/partial derivatives
 - geometric understanding of inner/outer products
+
 Probability theory 
 - understanding of and ability to manipulate basic concepts e.g. expected value, variance
 - conditional probabilities and Bayes' theorem
 - familiarity with basic identities and distributions
+
 Linear algebra 
 - eigenvalue decomposition
 - semidefiniteness and its implications
