@@ -47,3 +47,50 @@
 3. Understand how the radix sort algorithm works
 4. Understand the basis of the comparison-sorting lower bound, and why it does not apply to radix sort
 
+**Weeks 7/8/9: Hashing**
+1. Know why a direct table or hash table might be preferable to other implementations of a collection ADT
+2. Understand how to resolve collisions in a hash table by chaining
+3. Be able to explain the Simple Uniform Hashing assumption and why it is needed to ensure good average-case performance of hash table operations
+4. Know common strategies for converting integer-valued hashcodes to table indices, including both division and multiplicative hashing
+5. Know some strategies for converting non-integer objects to hashcodes
+6. Be able to articulate the difference in behavior between hashing a set and hashing a sequence
+7. Understand how to resolve collisions in a hash table by open addressing
+8. Be able to describe a hashDoS attack and to explain why most common hash functions are not resistant to a malicious attacker
+
+**Weeks 10/11: BSTs and Balanced BSTs**
+1. List some fundamental operations supported by an ordered collection type
+2. Describe how to do these fundamental operations on a binary search tree
+3. Define "balance" in a tree and explain why it is important its performance as an ordered collection
+4. Explain how to efficiently maintain the height and/or size of each subtree in a tree under dynamic insertion and deletion
+5. List some properties that guarantee that a tree will be balanced
+6. Explain how to dynamically maintain these properties in a tree under insertion and deletion
+7. Explain how to do a rotation operation on a tree and why it is important for rebalancing
+8. Perform insertion and deletion in an AVL tree
+9. Perform insertion in a 234 tree
+
+**Week 12: Graph Searches (BFS and DFS)**
+1. Understand graph terminology such as:
+* simple
+* connected
+* directed and undirected
+* dense and sparse
+2. Understand how to represent a graph using an
+* adjacency list
+* adjacency matrix
+3. Understand breadth-first and depth-first search
+4. Be able to perform both of these on a graph
+5. Know how to tell if a directed graph has a cycle
+6. Understand what a topological sort is
+7. Be able to apply topological sort to a directed acyclic graph
+
+**Week 13: Shortest Paths**
+1. Understand how Dijkstra's shortest-paths algorithm works
+2. Be able to analyze its complexity on dense and sparse graphs, with a binary or Fibonacci heap
+3. Understand why priority queues are relevant to graph algorithms
+
+**Week 14: Greedy Algorithms**
+1. Understand what is meant by term "greedy"
+2. Understand the definition of a minimum spanning tree for a graph
+3. Understand and be able to perform Prim's and Kruskal's MST algorithms
+4. Understand the asymptotic complexity of Prim's and Kruskal's algorithms
+5. Understand the general approach to proving a greedy algorithm correct
