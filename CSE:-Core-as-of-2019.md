@@ -25,4 +25,4 @@ More details [here](https://github.com/bsiever/WUSTL-CSE-Curriculum/wiki/Math-Re
 
 # Pre-Req Dependencies in Core 
 
-![Pre-Req Graph](https://raw.githubusercontent.com/bsiever/WUSTL-CSE-Curriculum/master/ReviewSP19/PrereqGraph/CorePreReqGraph.png?token=AAK3BBR7VKAJRUOHKDB3XS24575JG)
+![](ReviewSP19/PrereqGraph/CorePreReqGraph.png)
