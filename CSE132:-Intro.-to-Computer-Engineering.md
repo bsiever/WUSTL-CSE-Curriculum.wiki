@@ -20,7 +20,7 @@
 * Understand basic digital circuits
   * Be able to wire a polarized device
   * Be able to calculate resistance needed to conform to current limits (when there are differing constraints)
-
+* Able to implement an asynchronous serial communication protocol
 * Be able to explain basic memory organization (explain arrays of bytes and computing locations from the array's base)
 * Explain the need for stack and register conventions and/or problems if they conventions are not adhered to.
 * Write assembly language functions for modest tasks (using register/stack conventions)
