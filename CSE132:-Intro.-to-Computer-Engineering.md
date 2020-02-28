@@ -5,8 +5,7 @@
   * Be able to convert between hexadecimal to/from binary
   * Be able to explain how encoding of non-numeric concepts, like characters or enumerations, is accomplished
   * Be able to justify the choice of floating point representations vs. integer representations in a particular context
-  * Be be aware of units used and need for unit conversions common in binary systems (e.g., sensor readings to appropriate unit)
-
+  * Be able to perform unit conversions common in digital systems (e.g., sensor readings to appropriate unit)
 
 * Understanding heterogeneous systems
   * Be aware that data types and ranges vary with systems
@@ -15,12 +14,14 @@
 * Be able to implement a state machine in code from a diagram 
 * Be able to implement event driven code, where events are based on both I/O and timing periods
 * Be able to analyze timing of periodic tasks 
-
+* Be able to multiplex outputs for digital control 
+* Be able to explain the need for primitive filters on analog data and implement simple rolling average filters
 
 * Understand basic digital circuits
-  * Be able to wire a Polarized Device
+  * Be able to wire a polarized device
   * Be able to calculate resistance needed to conform to current limits (when there are differing constraints)
 
-* Be able to explain basic memory organization (be able to explain arrays of bytes)
+* Be able to explain basic memory organization (explain arrays of bytes and computing locations from the array's base)
 * Explain the need for stack and register conventions and/or problems if they conventions are not adhered to.
-* Write assembly language functions for modest tasks 
+* Write assembly language functions for modest tasks (using register/stack conventions)
+
