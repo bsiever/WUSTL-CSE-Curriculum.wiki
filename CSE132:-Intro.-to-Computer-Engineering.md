@@ -9,13 +9,15 @@
 
 * Understanding heterogeneous systems
   * Be aware that data types and ranges vary with systems
+  * Be able to explain importance of byte ordering concerns when exchanging multi-byte information between platforms
 
 * Be able to create a state machine diagram for a described scenario
 * Be able to implement a state machine in code from a diagram 
 * Be able to implement event driven code, where events are based on both I/O and timing periods
 * Be able to analyze timing of periodic tasks 
 * Be able to multiplex outputs for digital control 
-* Be able to explain the need for primitive filters on analog data and implement simple rolling average filters
+* Be able to explain the need for primitive filters on analog data
+* Be able to implement filters (rolling average)
 
 * Understand basic digital circuits
   * Be able to wire a polarized device
