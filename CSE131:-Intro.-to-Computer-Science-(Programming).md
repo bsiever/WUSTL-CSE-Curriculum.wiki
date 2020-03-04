@@ -20,11 +20,11 @@
 * Create a method/function for a given problem
 
 * Create appropriate arrays for a given problem 
-** Identify when arrays are needed 
-** The type and number of dimensions
-** How they should be used
+  * Identify when arrays are needed 
+  * The type and number of dimensions
+  * How they should be used
 * Explain the behavior of code that uses arrays (one or multi dimensional)
-* Be able to utilize a new API based on "typical documentation"
+* Be able to utilize a new API based on "typical documentation" (Ex: Javadoc docs for Java)
 * Identify recursive substructure in problems (where present and reasonably straight forward)
 * Explain the concept of recursion and where it may be beneficial
 * Given a description of a recursive process, create a working recursive algorithm
@@ -35,4 +35,5 @@
 * Be able to explain the differences between basic collections (Set, List, and Map)
 * Be able to make use of basic collections to solve problems
 * Be able to explain different notions of equality an equivalence
+* Be able to explain basic hash function concept
 * Understand basic concepts of reference variables (aliases for objects)
