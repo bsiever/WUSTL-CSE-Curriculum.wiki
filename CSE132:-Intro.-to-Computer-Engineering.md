@@ -11,6 +11,7 @@
   * Be aware that data types and ranges vary with systems
   * Be able to explain importance of byte ordering concerns when exchanging multi-byte information between platforms
 
+* Be able to explain the deficiencies that may arise due to blocking code
 * Be able to create a state machine diagram for a described scenario
 * Be able to implement a state machine in code from a diagram 
 * Be able to implement event driven code, where events are based on both I/O and timing periods
@@ -24,6 +25,10 @@
   * Be able to calculate resistance needed to conform to current limits (when there are differing constraints)
 * Able to implement an asynchronous serial communication protocol
 * Be able to explain basic memory organization (explain arrays of bytes and computing locations from the array's base)
-* Explain the need for stack and register conventions and/or problems if they conventions are not adhered to.
-* Write assembly language functions for modest tasks (using register/stack conventions)
+
+* Be able to explain the need for stack and register conventions and/or problems if they conventions are not adhered to
+* Be able to implement control logic (loops, if-statements, branching) in assembly language
+* Be able to implement operations on multi-byte data in assembly language
+* Be able to utilize and explain the use of flags  (as in CPU specific flag registers) in assembly language 
+* Write assembly language functions for modest tasks using register/stack conventions
 
