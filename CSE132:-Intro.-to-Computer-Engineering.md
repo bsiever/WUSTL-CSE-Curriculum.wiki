@@ -31,4 +31,9 @@
 * Be able to implement operations on multi-byte data in assembly language
 * Be able to utilize and explain the use of flags  (as in CPU specific flag registers) in assembly language 
 * Write assembly language functions for modest tasks using register/stack conventions
+* Be able to convert analog to digital values into appropriate units for a sensor measurement given sufficient data (e.g., analog reference and a summary of a data sheet for a sensor)
+* Be able to explain and quantify the precision of a value that's derived from analog-to-digital conversion 
+ analog reference and to read and interpret analog data
+* Be able to use do choose appropriately between  digital and analog I/O and make use of them correctly for a particular problem when given description of hardware and software needs
+
 
