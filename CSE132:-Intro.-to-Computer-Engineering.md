@@ -34,6 +34,10 @@
 * Be able to convert analog to digital values into appropriate units for a sensor measurement given sufficient data (e.g., analog reference and a summary of a data sheet for a sensor)
 * Be able to explain and quantify the precision of a value that's derived from analog-to-digital conversion 
  analog reference and to read and interpret analog data
-* Be able to use do choose appropriately between  digital and analog I/O and make use of them correctly for a particular problem when given description of hardware and software needs
-
+* Be able to choose appropriately between digital and analog I/O and make use of them correctly for a particular problem when given description of hardware and software needs
+* Be able to instrument system to observe what is really going on (e.g. print statements, protocol messages, LEDs, etc.).
+* Be able to reason about expected code or system behavior (what should the system do?)
+* Be able to locate a bug by getting observability into the system at different points and finding the bug between correct (expected) and incorrect behavior
+* Be able to read relevant information from a datasheet to use a component (e.g. an electronic device)
+* Be able to read relevant information from reference documentation (e.g. Arduino reference or Java documentation) to learn about and use new or unfamiliar library functions in programs
 
