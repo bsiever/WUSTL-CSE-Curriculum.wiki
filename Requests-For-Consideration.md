@@ -1,0 +1,1 @@
+* Chris Gill:  Students in CSE422 don't have enough prior exposure to "pointers, buffers, and file handles to manage data structures and moving data around in C programs".  Suggests it be covered in 361 or 332.  (2021-01-14)
