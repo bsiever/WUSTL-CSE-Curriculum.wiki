@@ -5,3 +5,5 @@ Welcome to the WUSTL-CSE-Curriculum wiki!
 [[CSE: Core as of 2019]]
 
 [[Agendas and Minutes]]
+
+[[Requests For Consideration]]
