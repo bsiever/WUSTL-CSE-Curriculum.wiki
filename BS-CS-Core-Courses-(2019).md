@@ -1,0 +1,6 @@
+- [[CSE131:-Intro.-to-Computer-Science-(Programming)]]
+- [[CSE132:-Intro.-to-Computer-Engineering]]
+- [[CSE-240-Logic-and-Discrete-Math]]
+- [[CSE-247-502N-Data-Structures-and-Algorithms]]
+- [[CSE332S-Object-oriented-software-development-lab]]
+- [[CSE-347-Analysis-of-Algorithms]]
